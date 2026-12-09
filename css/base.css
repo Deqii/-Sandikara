@@ -50,6 +50,24 @@ html {
   outline-offset: 2px;
 }
 
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 200;
+  padding: 10px 16px;
+  background: var(--color-blue);
+  color: var(--color-white);
+  border-radius: var(--radius-sm);
+  font: 600 14px var(--font-sans);
+  text-decoration: none;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 16px;
+}
+
 .on-accent :focus-visible {
   outline-color: var(--color-white);
 }
@@ -57,5 +75,14 @@ html {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

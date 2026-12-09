@@ -14,6 +14,18 @@ export function initFaq() {
     if (answer && config.faqAnswers[index] !== undefined) {
       answer.textContent = config.faqAnswers[index];
     }
+
+    const button = $(".qh", item);
+    const panel = $(".qa", item);
+    if (button && panel) {
+      const panelId = panel.id || `faq-panel-${index + 1}`;
+      panel.id = panelId;
+      panel.setAttribute("role", "region");
+      button.setAttribute("aria-controls", panelId);
+      const buttonId = button.id || `faq-button-${index + 1}`;
+      button.id = buttonId;
+      panel.setAttribute("aria-labelledby", buttonId);
+    }
   });
 
   const setState = (item, open, animate) => {
