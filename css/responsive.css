@@ -166,4 +166,8 @@
   .hero__visual {
     zoom: 0.64;
   }
+
+  .footer__wordmark {
+    font-size: 68px;
+  }
 }

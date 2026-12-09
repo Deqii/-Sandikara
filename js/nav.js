@@ -11,12 +11,14 @@ export function initNav() {
     toggle.addEventListener("click", () => {
       const open = box.classList.toggle("open");
       toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
     });
 
     $$(".nb nav a").forEach((link) =>
       link.addEventListener("click", () => {
         box.classList.remove("open");
         toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Buka menu");
       })
     );
   }

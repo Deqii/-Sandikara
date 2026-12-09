@@ -18,6 +18,7 @@
 <link href="css/responsive.css" rel="stylesheet"/>
 </head>
 <body>
+<a class="skip-link" href="#main">Lewati ke konten utama</a>
 <div class="navbar__box-1">
 <div class="w">
 <div class="nb navbar__flex-2">
@@ -27,11 +28,11 @@
             </div>
 <span class="navbar__text-5">sandikara</span>
 </div>
-<nav class="navbar__flex-6">
+<nav aria-label="Navigasi utama" class="navbar__flex-6" id="primary-nav">
 <i class="pill"></i><a class="navbar__box-7" href="#layanan">Layanan</a><a class="navbar__box-8" href="#karya">Karya</a><a class="navbar__box-9" href="#proses">Proses</a><a class="navbar__box-10" href="#tentang">Tentang</a>
 </nav>
 <a class="b navbar__box-11" data-modal="consult" href="#"><span class="lg">Jadwalkan konsultasi gratis</span><span class="sm">Jadwalkan</span><span class="navbar__flex-12"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24" width="16">
-<path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a><button aria-expanded="false" aria-label="Buka menu" class="mn">
+<path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a><button aria-controls="primary-nav" aria-expanded="false" aria-label="Buka menu" class="mn" type="button">
 <svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="20">
 <path d="M4 8h16M4 16h16"></path>
 </svg>
@@ -39,6 +40,7 @@
 </div>
 </div>
 </div>
+<main id="main">
 <div class="w hero__grid-1 hero">
 <div>
 <h1 class="hero__text-2">
@@ -754,56 +756,56 @@
 <div class="faq__grid-4 faq__grid">
 <div class="faq__grid-5">
 <div class="q open">
-<button aria-expanded="true" class="qh">
+<button aria-expanded="true" class="qh" type="button">
 <h3>Apakah konsultasi awal benar-benar gratis?</h3>
 <i class="pm"></i>
 </button>
 <div class="qa"><p>Ya, gratis.</p></div>
 </div>
 <div class="q">
-<button aria-expanded="false" class="qh">
+<button aria-expanded="false" class="qh" type="button">
 <h3>Berapa biaya membuat aplikasi?</h3>
 <i class="pm"></i>
 </button>
 <div class="qa"><p>[Jawaban]</p></div>
 </div>
 <div class="q">
-<button aria-expanded="false" class="qh">
+<button aria-expanded="false" class="qh" type="button">
 <h3>Berapa lama pengerjaannya?</h3>
 <i class="pm"></i>
 </button>
 <div class="qa"><p>[Jawaban]</p></div>
 </div>
 <div class="q">
-<button aria-expanded="false" class="qh">
+<button aria-expanded="false" class="qh" type="button">
 <h3>Siapa pemilik kode dan desainnya?</h3>
 <i class="pm"></i>
 </button>
 <div class="qa"><p>[Jawaban]</p></div>
 </div>
 <div class="q">
-<button aria-expanded="false" class="qh">
+<button aria-expanded="false" class="qh" type="button">
 <h3>Apakah ada dukungan setelah peluncuran?</h3>
 <i class="pm"></i>
 </button>
 <div class="qa"><p>[Jawaban]</p></div>
 </div>
 <div class="q">
-<button aria-expanded="false" class="qh">
+<button aria-expanded="false" class="qh" type="button">
 <h3>Bagaimana sistem pembayarannya?</h3>
 <i class="pm"></i>
 </button>
 <div class="qa"><p>[Jawaban]</p></div>
 </div>
 <div class="q">
-<button aria-expanded="false" class="qh">
+<button aria-expanded="false" class="qh" type="button">
 <h3>Bagaimana jika ada revisi?</h3>
 <i class="pm"></i>
 </button>
 <div class="qa"><p>[Jawaban]</p></div>
 </div>
 <div class="q">
-<button aria-expanded="false" class="qh">
+<button aria-expanded="false" class="qh" type="button">
 <h3>Apakah saya perlu paham teknis?</h3>
 <i class="pm"></i>
 </button>
@@ -835,6 +837,7 @@
 <a class="b cta__box-4" data-modal="consult" href="#">Jadwalkan konsultasi gratis</a>
 </div>
 </div>
+</main>
 <footer class="footer__box-1">
 <div class="w footer__box-2">
 <div class="footer__grid-3 footer__grid">
@@ -878,7 +881,7 @@
         sandikara
       </div>
 </footer>
-<button aria-controls="chat" aria-expanded="false" class="b fab__box-1" id="fab">
+<button aria-controls="chat" aria-expanded="false" class="b fab__box-1" id="fab" type="button">
 <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
 <path d="M21 12a8 8 0 01-11.6 7.1L3 21l1.9-5.6A8 8 0 1121 12z"></path></svg>Chat dengan kami
     </button>

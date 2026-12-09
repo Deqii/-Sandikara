@@ -7,7 +7,9 @@
   "scripts": {
     "dev": "vercel dev",
     "check": "node scripts/check.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "qa": "node scripts/qa.mjs",
+    "verify": "npm run check && npm test && npm run qa"
   },
   "dependencies": {
     "@google/genai": "^3.8.0"
