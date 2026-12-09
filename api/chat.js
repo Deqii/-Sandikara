@@ -65,16 +65,30 @@ export function sanitizeMessages(raw) {
     messages.push({ role, content });
   }
 
-  const total = messages.reduce((sum, message) => sum + message.content.length, 0);
+  while (messages.length > 0 && messages[0].role === "model") {
+    messages.shift();
+  }
+
+  const merged = [];
+  for (const message of messages) {
+    const previous = merged[merged.length - 1];
+    if (previous && previous.role === message.role) {
+      previous.content = `${previous.content}\n\n${message.content}`;
+    } else {
+      merged.push({ ...message });
+    }
+  }
+
+  const total = merged.reduce((sum, message) => sum + message.content.length, 0);
   if (total > MAX_TOTAL_LENGTH) {
     return { error: "Percakapan terlalu panjang. Mulai percakapan baru." };
   }
 
-  if (messages[messages.length - 1].role !== "user") {
+  if (merged[merged.length - 1].role !== "user") {
     return { error: "Pesan terakhir harus dari pengguna." };
   }
 
-  return { messages };
+  return { messages: merged };
 }
 
 export function toGeminiContents(messages) {

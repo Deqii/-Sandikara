@@ -47,16 +47,27 @@ test("sanitizeMessages rejects non-array and empty input", () => {
   assert.match(sanitizeMessages([]).error, /kosong/);
 });
 
-test("sanitizeMessages trims, normalizes, and keeps only last 20", () => {
+test("sanitizeMessages trims, normalizes, and keeps only last 20 then drops leading model", () => {
   const raw = Array.from({ length: 25 }, (_, i) => ({
     role: i % 2 === 0 ? "user" : "assistant",
     content: `  pesan ${i}  `,
   }));
   const { messages } = sanitizeMessages(raw);
-  assert.equal(messages.length, 20);
-  assert.equal(messages[0].content, "pesan 5");
-  assert.equal(messages[0].role, "model");
-  assert.equal(messages[1].role, "user");
+  assert.equal(messages.length, 19);
+  assert.equal(messages[0].content, "pesan 6");
+  assert.equal(messages[0].role, "user");
+  assert.equal(messages[messages.length - 1].role, "user");
+});
+
+test("sanitizeMessages merges consecutive same-role turns", () => {
+  const { messages } = sanitizeMessages([
+    { role: "user", content: "halo" },
+    { role: "user", content: "saya mau website" },
+  ]);
+  assert.equal(messages.length, 1);
+  assert.equal(messages[0].role, "user");
+  assert.match(messages[0].content, /halo/);
+  assert.match(messages[0].content, /website/);
 });
 
 test("sanitizeMessages rejects empty, overlong, and non-user-final messages", () => {

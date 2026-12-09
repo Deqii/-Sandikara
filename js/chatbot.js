@@ -61,6 +61,14 @@ function saveHistory(messages) {
   }
 }
 
+export function fetchWithTimeout(url, options = {}, timeoutMs = 20000, fetchImpl = fetch) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  return fetchImpl(url, { ...options, signal: controller.signal }).finally(() =>
+    clearTimeout(timer)
+  );
+}
+
 export function initChatbot() {
   const chat = document.querySelector("#chat");
   const fab = document.querySelector("#fab");
@@ -151,7 +159,7 @@ export function initChatbot() {
     showTyping();
 
     try {
-      const response = await fetch("/api/chat", {
+      const response = await fetchWithTimeout("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ messages: history }),
