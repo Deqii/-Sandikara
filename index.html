@@ -1,0 +1,4836 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sandikara — Software house Indonesia</title>
+    <meta
+      name="description"
+      content="Website, aplikasi web, dan aplikasi mobile untuk bisnis Anda, dengan progres proyek yang selalu terlihat."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, sans-serif;
+        color: #0b2239;
+        background: #f5fbfd;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Instrument Serif", serif;
+        font-weight: 400;
+        margin: 0;
+      }
+      em {
+        font-style: italic;
+        color: #005a9c;
+      }
+      a {
+        color: #005a9c;
+      }
+      nav a {
+        color: #0b2239;
+        text-decoration: none;
+      }
+      .w {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 40px;
+      }
+      .b {
+        display: inline-block;
+        box-sizing: border-box;
+        background: #005a9c;
+        color: #fff;
+        font: 600 15px Inter, sans-serif;
+        padding: 14px 22px;
+        border-radius: 8px;
+        text-decoration: none;
+        text-align: center;
+        border: 0;
+      }
+      .o {
+        background: transparent;
+        color: #005a9c;
+        border: 1px solid #005a9c;
+      }
+      .m {
+        color: #4a6577;
+      }
+      .c {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        box-sizing: border-box;
+        min-height: 44px;
+        border: 1px solid #6b8a9c;
+        border-radius: 8px;
+        padding: 8px 14px;
+        font: 500 14px Inter, sans-serif;
+        color: #0b2239;
+        background: #fff;
+      }
+      .s {
+        background: #a0e0ef;
+        border-color: #005a9c;
+        color: #005a9c;
+      }
+      .x {
+        border-style: dashed;
+        color: #4a6577;
+        background: transparent;
+      }
+      .k {
+        background: #fff;
+        border: 1px solid #c6ecf5;
+        border-radius: 14px;
+        padding: 24px;
+        box-shadow: 0 1px 2px rgba(11, 34, 57, 0.04),
+          0 18px 36px -22px rgba(0, 90, 156, 0.3);
+      }
+      .i {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        background: #e3f6fa;
+        color: #005a9c;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 18px;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      [id] {
+        scroll-margin-top: 24px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      :focus-visible {
+        outline: 2px solid #005a9c;
+        outline-offset: 2px;
+      }
+      [style*="background:#005A9C"] :focus-visible {
+        outline-color: #fff;
+      }
+      .ln {
+        display: block;
+        overflow: hidden;
+        padding-bottom: 0.1em;
+      }
+      .ln > span {
+        display: block;
+      }
+      h1 em {
+        position: relative;
+        display: inline-block;
+      }
+      h1 em i {
+        position: absolute;
+        left: 0;
+        bottom: 0.04em;
+        height: 3px;
+        width: 100%;
+        background: #60c1e5;
+        transform-origin: 0 50%;
+      }
+      .k {
+        transition: translate 0.3s, box-shadow 0.3s;
+      }
+      .k:hover {
+        translate: 0 -6px;
+      }
+      .k a > span {
+        transition: translate 0.3s;
+      }
+      .k:hover a > span {
+        translate: 4px 0;
+      }
+      a.b {
+        transition: background 0.2s;
+      }
+      a.b:hover {
+        background: #004b82;
+      }
+      .nb nav a {
+        position: relative;
+        z-index: 1;
+        transition: color 0.3s;
+      }
+      .nb nav a.on {
+        color: #005a9c;
+      }
+      .sm {
+        display: none;
+      }
+      .pill {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 0;
+        border-radius: 99px;
+        background: #e3f6fa;
+        opacity: 0;
+      }
+      .mn {
+        display: none;
+        margin-left: 8px;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        border: 0;
+        background: #e3f6fa;
+        color: #005a9c;
+        cursor: pointer;
+        align-items: center;
+        justify-content: center;
+      }
+      .prog {
+        height: 3px;
+        background: #c6ecf5;
+        border-radius: 3px;
+        margin-bottom: 20px;
+        overflow: hidden;
+      }
+      .prog i {
+        display: block;
+        height: 100%;
+        background: #005a9c;
+        transform-origin: 0 50%;
+      }
+      .q {
+        background: #fff;
+        border: 1px solid #c6ecf5;
+        border-radius: 20px;
+      }
+      .q.open {
+        box-shadow: 0 18px 36px -22px rgba(0, 90, 156, 0.3);
+      }
+      .qh {
+        all: unset;
+        box-sizing: border-box;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        padding: 16px 24px;
+        cursor: pointer;
+      }
+      .qh:focus-visible {
+        outline: 2px solid #005a9c;
+        outline-offset: 2px;
+      }
+      .qh h3 {
+        font-size: 24px;
+        line-height: 1.15;
+      }
+      .qa {
+        height: 0;
+        overflow: hidden;
+      }
+      .qa p {
+        margin: 0;
+        padding: 0 24px 18px;
+        color: #4a6577;
+      }
+      .pm {
+        flex: none;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: #e3f6fa;
+        color: #005a9c;
+        position: relative;
+        transition: background 0.3s, color 0.3s;
+      }
+      .pm:before,
+      .pm:after {
+        content: "";
+        position: absolute;
+        left: 9px;
+        top: 15px;
+        width: 14px;
+        height: 2px;
+        background: currentColor;
+        border-radius: 2px;
+      }
+      .pm:after {
+        transition: rotate 0.35s;
+      }
+      .q:not(.open) .pm:after {
+        rotate: 90deg;
+      }
+      .q.open .pm {
+        background: #005a9c;
+        color: #fff;
+      }
+      #chat > div {
+        width: 100% !important;
+        height: 100% !important;
+      }
+      @media (max-width: 899px) {
+        .w {
+          padding-left: 20px !important;
+          padding-right: 20px !important;
+        }
+        [style*="1.1fr 1fr"],
+        [style*="repeat(3,1fr);gap:20px"],
+        [style*="repeat(3,1fr);grid-auto-rows"],
+        [style*="1.25fr 1fr"],
+        [style*="1fr 1.05fr"],
+        [style*="1.8fr 1fr"] {
+          grid-template-columns: 1fr !important;
+        }
+        [style*="repeat(4,1fr)"],
+        [style*="1.6fr 1fr 1fr 1fr"] {
+          grid-template-columns: 1fr 1fr !important;
+        }
+        [style*="grid-column:"] {
+          grid-column: auto !important;
+          grid-row: auto !important;
+        }
+        [style*="padding-top:88px"] {
+          padding-top: 56px !important;
+        }
+        [style*="padding-bottom:96px"] {
+          padding-bottom: 56px !important;
+        }
+        [style*="padding-top:96px"] {
+          padding-top: 40px !important;
+          padding-bottom: 48px !important;
+        }
+        [style*="gap:64px"] {
+          gap: 32px !important;
+        }
+        [style*="justify-content:space-between;gap:40px"] {
+          flex-direction: column !important;
+          align-items: flex-start !important;
+          gap: 20px !important;
+        }
+        [style*="display:flex;gap:12px"] {
+          flex-wrap: wrap;
+        }
+        [style*="width:520px;height:440px"] {
+          zoom: 0.8;
+        }
+        [style*="grid-column:1/3;grid-row:1;"] {
+          padding-bottom: 210px !important;
+        }
+        [style*="grid-column:3;grid-row:1/3;"] {
+          padding-bottom: 230px !important;
+        }
+        [style*="grid-column:2/4"] {
+          padding-bottom: 120px !important;
+        }
+        [style*="margin-top:-28px;display:flex"] {
+          top: auto !important;
+          bottom: 28px !important;
+          margin-top: 0 !important;
+        }
+        [style*="height:300px;background:#60C1E5"] {
+          height: 230px !important;
+        }
+        [style*="min-height:340px"] {
+          min-height: 0 !important;
+        }
+        [style*="width:210px"] {
+          width: 120px !important;
+        }
+        [style*="width:130px;height:230px"] {
+          width: 90px !important;
+          height: 160px !important;
+          margin-left: -45px !important;
+        }
+        [style*="font:400 240px"] {
+          font-size: 104px !important;
+        }
+        .nb nav {
+          display: none !important;
+        }
+        .nb.open nav {
+          display: flex !important;
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: calc(100% + 8px);
+          flex-direction: column;
+          background: #fff;
+          border: 1px solid #c6ecf5;
+          border-radius: 24px;
+          padding: 8px;
+          box-shadow: 0 18px 36px -18px rgba(0, 90, 156, 0.4);
+          z-index: 20;
+        }
+        .pill {
+          display: none;
+        }
+        .mn {
+          display: inline-flex;
+        }
+        .nb .b {
+          margin-left: auto;
+          padding: 6px 6px 6px 16px !important;
+          gap: 8px !important;
+          font-size: 14px !important;
+        }
+        .nb {
+          padding-left: 16px !important;
+        }
+        .lg {
+          display: none;
+        }
+        .sm {
+          display: inline;
+        }
+        .qh {
+          padding: 14px 18px;
+        }
+        .qh h3 {
+          font-size: 20px;
+        }
+      }
+      @media (max-width: 640px) {
+        [style*="repeat(4,1fr)"] {
+          grid-template-columns: 1fr !important;
+        }
+      }
+      @media (max-width: 520px) {
+        [style*="width:520px;height:440px"] {
+          zoom: 0.64;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div style="padding-top: 20px">
+      <div class="w">
+        <div
+          class="nb"
+          style="
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #fff;
+            border: 1px solid #c6ecf5;
+            border-radius: 99px;
+            padding: 8px 8px 8px 24px;
+            box-shadow: 0 14px 34px -18px rgba(0, 90, 156, 0.35);
+          "
+        >
+          <div style="display: flex; align-items: center; gap: 10px">
+            <div
+              style="
+                width: 24px;
+                height: 24px;
+                border-radius: 6px;
+                background: #005a9c;
+                color: #fff;
+                font: 600 13px Inter, sans-serif;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              S
+            </div>
+            <span style="font: 400 28px Instrument Serif, serif"
+              >sandikara</span
+            >
+          </div>
+          <nav
+            style="
+              position: relative;
+              display: flex;
+              gap: 4px;
+              font-size: 14px;
+              font-weight: 500;
+            "
+          >
+            <i class="pill"></i
+            ><a href="#layanan" style="padding: 10px 18px; border-radius: 99px"
+              >Layanan</a
+            ><a href="#karya" style="padding: 10px 18px; border-radius: 99px"
+              >Karya</a
+            ><a href="#proses" style="padding: 10px 18px; border-radius: 99px"
+              >Proses</a
+            ><a href="#tentang" style="padding: 10px 18px; border-radius: 99px"
+              >Tentang</a
+            >
+          </nav>
+          <a
+            class="b"
+            href="#"
+            style="
+              display: inline-flex;
+              align-items: center;
+              gap: 12px;
+              border-radius: 99px;
+              padding: 8px 8px 8px 22px;
+            "
+            ><span class="lg">Jadwalkan konsultasi gratis</span
+            ><span class="sm">Jadwalkan</span
+            ><span
+              style="
+                width: 32px;
+                height: 32px;
+                border-radius: 50%;
+                background: #fff;
+                color: #005a9c;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" /></svg></span></a
+          ><button class="mn" aria-label="Buka menu" aria-expanded="false">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M4 8h16M4 16h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      class="w"
+      style="
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 48px;
+        align-items: center;
+        padding-top: 96px;
+        padding-bottom: 96px;
+      "
+    >
+      <div>
+        <h1 style="font-size: clamp(52px, 9vw, 92px); line-height: 0.96">
+          Kode rapi.<br />Rilis cepat.<br />Skala tanpa <em>drama.</em>
+        </h1>
+        <p
+          class="m"
+          style="
+            font-size: 18px;
+            line-height: 1.6;
+            max-width: 480px;
+            margin: 28px 0 32px;
+          "
+        >
+          Kami membuat website, aplikasi web, dan aplikasi mobile untuk bisnis
+          Anda. Progres proyek selalu terlihat.
+        </p>
+        <div style="display: flex; gap: 12px">
+          <a
+            class="b"
+            href="#"
+            style="display: inline-flex; align-items: center; gap: 8px"
+            >Jadwalkan konsultasi gratis<svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14M13 6l6 6-6 6" /></svg></a
+          ><a class="b o" href="#">Lihat cara kerja</a>
+        </div>
+        <p class="m" style="font-size: 13px; margin: 16px 0 0">
+          Gratis · balasan ≤1 jam di jam kerja
+        </p>
+      </div>
+      <div
+        style="position: relative; width: 520px; height: 440px"
+        aria-hidden="true"
+      >
+        <div
+          style="
+            position: absolute;
+            right: 0;
+            top: 20px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: #e3f6fa;
+          "
+        ></div>
+        <div
+          style="
+            position: absolute;
+            left: 0;
+            top: 50px;
+            width: 430px;
+            height: 310px;
+            background: #fff;
+            border: 1px solid #c6ecf5;
+            border-radius: 16px;
+            box-shadow: 0 30px 60px -24px rgba(0, 90, 156, 0.35);
+            overflow: hidden;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              gap: 6px;
+              align-items: center;
+              padding: 0 16px;
+              height: 36px;
+              border-bottom: 1px solid #e3f6fa;
+            "
+          >
+            <i
+              style="
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background: #c6ecf5;
+              "
+            ></i
+            ><i
+              style="
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background: #c6ecf5;
+              "
+            ></i
+            ><i
+              style="
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background: #c6ecf5;
+              "
+            ></i>
+          </div>
+          <div style="display: flex; height: 274px">
+            <div style="width: 92px; padding: 18px 14px; background: #f5fbfd">
+              <div
+                style="
+                  width: 100%;
+                  height: 8px;
+                  border-radius: 4px;
+                  background: #a0e0ef;
+                  margin: 0 0 12px;
+                "
+              ></div>
+              <div
+                style="
+                  width: 100%;
+                  height: 8px;
+                  border-radius: 4px;
+                  background: #e3f6fa;
+                  margin: 0 0 12px;
+                "
+              ></div>
+              <div
+                style="
+                  width: 100%;
+                  height: 8px;
+                  border-radius: 4px;
+                  background: #e3f6fa;
+                  margin: 0 0 12px;
+                "
+              ></div>
+              <div
+                style="
+                  width: 100%;
+                  height: 8px;
+                  border-radius: 4px;
+                  background: #e3f6fa;
+                  margin: 0 0 12px;
+                "
+              ></div>
+            </div>
+            <div style="flex: 1; padding: 18px">
+              <div style="display: flex; gap: 12px; margin-bottom: 14px">
+                <div
+                  style="
+                    flex: 1;
+                    border: 1px solid #e3f6fa;
+                    border-radius: 10px;
+                    padding: 12px;
+                  "
+                >
+                  <div
+                    style="
+                      width: 70%;
+                      height: 10px;
+                      border-radius: 4px;
+                      background: #005a9c;
+                      margin: 0 0 8px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 40%;
+                      height: 7px;
+                      border-radius: 4px;
+                      background: #c6ecf5;
+                      margin: 0 0 8px;
+                    "
+                  ></div>
+                </div>
+                <div
+                  style="
+                    flex: 1;
+                    border: 1px solid #e3f6fa;
+                    border-radius: 10px;
+                    padding: 10px;
+                    display: flex;
+                    align-items: flex-end;
+                    gap: 6px;
+                    height: 62px;
+                    box-sizing: border-box;
+                  "
+                >
+                  <i
+                    style="
+                      width: 14px;
+                      height: 18px;
+                      border-radius: 3px 3px 0 0;
+                      background: #a0e0ef;
+                    "
+                  ></i
+                  ><i
+                    style="
+                      width: 14px;
+                      height: 30px;
+                      border-radius: 3px 3px 0 0;
+                      background: #60c1e5;
+                    "
+                  ></i
+                  ><i
+                    style="
+                      width: 14px;
+                      height: 44px;
+                      border-radius: 3px 3px 0 0;
+                      background: #005a9c;
+                    "
+                  ></i>
+                </div>
+              </div>
+              <svg
+                viewBox="0 0 300 100"
+                width="100%"
+                height="100"
+                aria-hidden="true"
+              >
+                <path
+                  d="M0 80C40 72 60 52 100 56S170 26 210 32 270 8 300 4V100H0Z"
+                  fill="#E3F6FA"
+                />
+                <path
+                  d="M0 80C40 72 60 52 100 56S170 26 210 32 270 8 300 4"
+                  fill="none"
+                  stroke="#005A9C"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div
+          style="
+            position: absolute;
+            right: 14px;
+            top: 130px;
+            width: 150px;
+            height: 290px;
+            background: #0b2239;
+            border-radius: 30px;
+            padding: 6px;
+            box-sizing: border-box;
+            box-shadow: 0 30px 50px -20px rgba(11, 34, 57, 0.5);
+          "
+        >
+          <div
+            style="
+              height: 100%;
+              background: #fff;
+              border-radius: 24px;
+              padding: 18px 12px;
+              box-sizing: border-box;
+            "
+          >
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                margin-bottom: 14px;
+              "
+            >
+              <i
+                style="
+                  width: 26px;
+                  height: 26px;
+                  border-radius: 50%;
+                  background: #a0e0ef;
+                "
+              ></i>
+              <div style="flex: 1">
+                <div
+                  style="
+                    width: 70%;
+                    height: 6px;
+                    border-radius: 4px;
+                    background: #0b2239;
+                    margin: 0 0 5px;
+                  "
+                ></div>
+                <div
+                  style="
+                    width: 45%;
+                    height: 7px;
+                    border-radius: 4px;
+                    background: #c6ecf5;
+                    margin: 0 0 8px;
+                  "
+                ></div>
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                gap: 8px;
+                align-items: center;
+                border: 1px solid #e3f6fa;
+                border-radius: 10px;
+                padding: 8px;
+                margin-bottom: 8px;
+              "
+            >
+              <i
+                style="
+                  width: 22px;
+                  height: 22px;
+                  border-radius: 6px;
+                  background: #a0e0ef;
+                "
+              ></i>
+              <div style="flex: 1">
+                <div
+                  style="
+                    width: 80%;
+                    height: 6px;
+                    border-radius: 4px;
+                    background: #c6ecf5;
+                    margin: 0 0 4px;
+                  "
+                ></div>
+                <div
+                  style="
+                    width: 50%;
+                    height: 5px;
+                    border-radius: 4px;
+                    background: #e3f6fa;
+                    margin: 0;
+                  "
+                ></div>
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                gap: 8px;
+                align-items: center;
+                border: 1px solid #e3f6fa;
+                border-radius: 10px;
+                padding: 8px;
+                margin-bottom: 8px;
+              "
+            >
+              <i
+                style="
+                  width: 22px;
+                  height: 22px;
+                  border-radius: 6px;
+                  background: #60c1e5;
+                "
+              ></i>
+              <div style="flex: 1">
+                <div
+                  style="
+                    width: 80%;
+                    height: 6px;
+                    border-radius: 4px;
+                    background: #c6ecf5;
+                    margin: 0 0 4px;
+                  "
+                ></div>
+                <div
+                  style="
+                    width: 50%;
+                    height: 5px;
+                    border-radius: 4px;
+                    background: #e3f6fa;
+                    margin: 0;
+                  "
+                ></div>
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                gap: 8px;
+                align-items: center;
+                border: 1px solid #e3f6fa;
+                border-radius: 10px;
+                padding: 8px;
+                margin-bottom: 8px;
+              "
+            >
+              <i
+                style="
+                  width: 22px;
+                  height: 22px;
+                  border-radius: 6px;
+                  background: #005a9c;
+                "
+              ></i>
+              <div style="flex: 1">
+                <div
+                  style="
+                    width: 80%;
+                    height: 6px;
+                    border-radius: 4px;
+                    background: #c6ecf5;
+                    margin: 0 0 4px;
+                  "
+                ></div>
+                <div
+                  style="
+                    width: 50%;
+                    height: 5px;
+                    border-radius: 4px;
+                    background: #e3f6fa;
+                    margin: 0;
+                  "
+                ></div>
+              </div>
+            </div>
+            <div
+              style="
+                margin-top: 10px;
+                height: 30px;
+                border-radius: 8px;
+                background: #005a9c;
+              "
+            ></div>
+          </div>
+        </div>
+        <div
+          style="
+            position: absolute;
+            left: -16px;
+            bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff;
+            border: 1px solid #c6ecf5;
+            border-radius: 99px;
+            padding: 8px 14px 8px 8px;
+            font: 600 13px Inter, sans-serif;
+            box-shadow: 0 12px 24px -12px rgba(0, 90, 156, 0.35);
+          "
+        >
+          <span
+            style="
+              width: 24px;
+              height: 24px;
+              border-radius: 50%;
+              background: #005a9c;
+              color: #fff;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+            ><svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              M5 12l5 5 9-10
+            </svg></span
+          >Demo sprint siap
+        </div>
+        <div
+          style="
+            position: absolute;
+            right: 170px;
+            top: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff;
+            border: 1px solid #c6ecf5;
+            border-radius: 99px;
+            padding: 8px 14px 8px 8px;
+            font: 600 13px Inter, sans-serif;
+            box-shadow: 0 12px 24px -12px rgba(0, 90, 156, 0.35);
+          "
+        >
+          <span
+            style="
+              width: 24px;
+              height: 24px;
+              border-radius: 50%;
+              background: #005a9c;
+              color: #fff;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+            ><svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 2" /></svg></span
+          >Balasan ≤1 jam
+        </div>
+      </div>
+    </div>
+    <div class="w" style="padding-top: 8px">
+      <div
+        style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px"
+      >
+        <div
+          style="
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            box-sizing: border-box;
+            min-height: 150px;
+            padding: 28px;
+            border-radius: 24px;
+            background: #a0e0ef;
+            border: 1px solid #a0e0ef;
+            color: #0b2239;
+          "
+        >
+          <div>
+            <div style="font: 400 52px/1 Instrument Serif, serif">Gratis</div>
+            <div style="font-size: 14px; margin-top: 8px; color: #1b4b66">
+              konsultasi awal
+            </div>
+          </div>
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              align-items: flex-end;
+              gap: 10px;
+            "
+          >
+            <div
+              style="
+                width: 56px;
+                height: 56px;
+                border-radius: 50%;
+                background: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #005a9c;
+              "
+            >
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 3l2.4 2 3.1-.3.9 3 2.6 1.7-1 3 1 3-2.6 1.7-.9 3-3.1-.3L12 21l-2.4-2-3.1.3-.9-3L3 14.6l1-3-1-3L5.6 6.9l.9-3 3.1.3z"
+                />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div
+          style="
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            box-sizing: border-box;
+            min-height: 150px;
+            padding: 28px;
+            border-radius: 24px;
+            background: #fff;
+            border: 1px solid #c6ecf5;
+            color: #0b2239;
+          "
+        >
+          <div>
+            <div style="font: 400 52px/1 Instrument Serif, serif">≤1 jam</div>
+            <div style="font-size: 14px; margin-top: 8px; color: #4a6577">
+              balasan di jam kerja
+            </div>
+          </div>
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              align-items: flex-end;
+              gap: 10px;
+            "
+          >
+            <div
+              style="
+                width: 56px;
+                height: 56px;
+                border-radius: 50%;
+                background: #e3f6fa;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #005a9c;
+              "
+            >
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div
+          style="
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            box-sizing: border-box;
+            min-height: 150px;
+            padding: 28px;
+            border-radius: 24px;
+            background: #005a9c;
+            border: 1px solid #005a9c;
+            color: #fff;
+          "
+        >
+          <div>
+            <div style="font: 400 52px/1 Instrument Serif, serif">
+              Tiap sprint
+            </div>
+            <div style="font-size: 14px; margin-top: 8px; color: #dcebf5">
+              demo progres
+            </div>
+          </div>
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              align-items: flex-end;
+              gap: 10px;
+            "
+          >
+            <div
+              style="
+                width: 56px;
+                height: 56px;
+                border-radius: 50%;
+                background: rgba(255, 255, 255, 0.16);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #fff;
+              "
+            >
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M17 2l4 4-4 4" />
+                <path d="M3 11V9a3 3 0 013-3h15M7 22l-4-4 4-4" />
+                <path d="M21 13v2a3 3 0 01-3 3H3" />
+              </svg>
+            </div>
+            <div style="display: flex; gap: 5px">
+              <i
+                style="
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  box-sizing: border-box;
+                  background: #fff;
+                "
+              ></i
+              ><i
+                style="
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  box-sizing: border-box;
+                  background: #fff;
+                "
+              ></i
+              ><i
+                style="
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  box-sizing: border-box;
+                  background: #fff;
+                "
+              ></i
+              ><i
+                style="
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  box-sizing: border-box;
+                  border: 1.5px solid #fff;
+                "
+              ></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="w" style="padding-top: 88px; padding-bottom: 96px">
+      <div
+        style="
+          font-size: 12px;
+          font-weight: 600;
+          letter-spacing: 0.14em;
+          text-transform: uppercase;
+          color: #005a9c;
+          margin-bottom: 12px;
+        "
+      >
+        <span id="layanan"></span>(01) Layanan
+      </div>
+      <h2 style="font-size: clamp(36px, 5.2vw, 56px); margin-bottom: 40px">
+        Dari ide sampai produksi
+      </h2>
+      <div
+        style="
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          grid-auto-rows: minmax(270px, auto);
+          gap: 20px;
+        "
+      >
+        <div
+          class="k"
+          style="
+            grid-column: 1/3;
+            grid-row: 1;
+            background: #005a9c;
+            border-color: #005a9c;
+            color: #fff;
+            border-radius: 24px;
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 22px;
+            "
+          >
+            <div
+              class="i"
+              style="
+                margin: 0;
+                background: rgba(255, 255, 255, 0.16);
+                color: #fff;
+              "
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path
+                  d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"
+                />
+              </svg>
+            </div>
+            <span
+              style="
+                font: 600 11px Inter, sans-serif;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #dcebf5;
+              "
+              >Aplikasi web</span
+            >
+          </div>
+          <h3 style="font-size: 44px; line-height: 1.05">Website</h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              margin: 10px 0 18px;
+              color: #dcebf5;
+              max-width: 250px;
+            "
+          >
+            Tampilan bisnis Anda di internet, dari profil usaha sampai toko
+            online.
+          </p>
+          <a
+            href="#"
+            style="
+              margin-top: auto;
+              display: inline-flex;
+              align-items: center;
+              gap: 8px;
+              font-size: 14px;
+              font-weight: 600;
+              color: #fff;
+              text-decoration: none;
+            "
+            >Konsultasikan<span
+              style="
+                width: 28px;
+                height: 28px;
+                border-radius: 50%;
+                background: #fff;
+                color: #005a9c;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" /></svg></span
+          ></a>
+          <div
+            style="
+              position: absolute;
+              right: 28px;
+              bottom: 0;
+              width: 250px;
+              height: 180px;
+              background: #fff;
+              border-radius: 14px 14px 0 0;
+              padding: 12px 14px;
+              box-sizing: border-box;
+              box-shadow: 0 24px 40px -20px rgba(0, 0, 0, 0.45);
+              overflow: hidden;
+            "
+          >
+            <div style="display: flex; gap: 5px; margin-bottom: 12px">
+              <i
+                style="
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  background: #c6ecf5;
+                "
+              ></i
+              ><i
+                style="
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  background: #c6ecf5;
+                "
+              ></i
+              ><i
+                style="
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  background: #c6ecf5;
+                "
+              ></i>
+            </div>
+            <div
+              style="
+                width: 60%;
+                height: 9px;
+                border-radius: 4px;
+                background: #0b2239;
+                margin: 0 0 7px;
+              "
+            ></div>
+            <div
+              style="
+                width: 40%;
+                height: 7px;
+                border-radius: 4px;
+                background: #c6ecf5;
+                margin: 0 0 14px;
+              "
+            ></div>
+            <div style="display: flex; align-items: flex-end; gap: 8px">
+              <i
+                style="
+                  width: 16px;
+                  height: 26px;
+                  border-radius: 3px 3px 0 0;
+                  background: #a0e0ef;
+                "
+              ></i
+              ><i
+                style="
+                  width: 16px;
+                  height: 44px;
+                  border-radius: 3px 3px 0 0;
+                  background: #60c1e5;
+                "
+              ></i
+              ><i
+                style="
+                  width: 16px;
+                  height: 64px;
+                  border-radius: 3px 3px 0 0;
+                  background: #005a9c;
+                "
+              ></i>
+            </div>
+          </div>
+        </div>
+        <div
+          class="k"
+          style="
+            grid-column: 3;
+            grid-row: 1/3;
+            background: #a0e0ef;
+            border-color: #a0e0ef;
+            color: #0b2239;
+            border-radius: 24px;
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 22px;
+            "
+          >
+            <div class="i" style="margin: 0; background: #fff; color: #005a9c">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="7" y="2.5" width="10" height="19" rx="2.5" />
+                <path d="M11 18.5h2" />
+              </svg>
+            </div>
+            <span
+              style="
+                font: 600 11px Inter, sans-serif;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #1b4b66;
+              "
+              >Android dan iOS</span
+            >
+          </div>
+          <h3 style="font-size: 40px; line-height: 1.05">Aplikasi mobile</h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              margin: 10px 0 18px;
+              color: #1b4b66;
+              max-width: 250px;
+            "
+          >
+            Aplikasi di ponsel pelanggan Anda, untuk Android dan iPhone.
+          </p>
+          <a
+            href="#"
+            style="
+              margin-top: auto;
+              display: inline-flex;
+              align-items: center;
+              gap: 8px;
+              font-size: 14px;
+              font-weight: 600;
+              color: #0b2239;
+              text-decoration: none;
+            "
+            >Konsultasikan<span
+              style="
+                width: 28px;
+                height: 28px;
+                border-radius: 50%;
+                background: #0b2239;
+                color: #a0e0ef;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" /></svg></span
+          ></a>
+          <div
+            style="
+              position: absolute;
+              right: 28px;
+              bottom: -40px;
+              width: 150px;
+              height: 250px;
+              background: #0b2239;
+              border-radius: 28px;
+              padding: 6px;
+              box-sizing: border-box;
+              box-shadow: 0 24px 40px -20px rgba(11, 34, 57, 0.6);
+            "
+          >
+            <div
+              style="
+                height: 100%;
+                background: #fff;
+                border-radius: 22px;
+                padding: 16px 10px;
+                box-sizing: border-box;
+              "
+            >
+              <div
+                style="
+                  width: 55%;
+                  height: 6px;
+                  border-radius: 4px;
+                  background: #0b2239;
+                  margin: 0 0 12px;
+                "
+              ></div>
+              <div
+                style="
+                  display: flex;
+                  gap: 6px;
+                  align-items: center;
+                  margin-bottom: 7px;
+                "
+              >
+                <i
+                  style="
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 6px;
+                    background: #a0e0ef;
+                  "
+                ></i>
+                <div style="flex: 1">
+                  <div
+                    style="
+                      width: 80%;
+                      height: 5px;
+                      border-radius: 4px;
+                      background: #c6ecf5;
+                      margin: 0 0 3px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 45%;
+                      height: 5px;
+                      border-radius: 4px;
+                      background: #e3f6fa;
+                      margin: 0;
+                    "
+                  ></div>
+                </div>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  gap: 6px;
+                  align-items: center;
+                  margin-bottom: 7px;
+                "
+              >
+                <i
+                  style="
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 6px;
+                    background: #60c1e5;
+                  "
+                ></i>
+                <div style="flex: 1">
+                  <div
+                    style="
+                      width: 80%;
+                      height: 5px;
+                      border-radius: 4px;
+                      background: #c6ecf5;
+                      margin: 0 0 3px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 45%;
+                      height: 5px;
+                      border-radius: 4px;
+                      background: #e3f6fa;
+                      margin: 0;
+                    "
+                  ></div>
+                </div>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  gap: 6px;
+                  align-items: center;
+                  margin-bottom: 7px;
+                "
+              >
+                <i
+                  style="
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 6px;
+                    background: #005a9c;
+                  "
+                ></i>
+                <div style="flex: 1">
+                  <div
+                    style="
+                      width: 80%;
+                      height: 5px;
+                      border-radius: 4px;
+                      background: #c6ecf5;
+                      margin: 0 0 3px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      width: 45%;
+                      height: 5px;
+                      border-radius: 4px;
+                      background: #e3f6fa;
+                      margin: 0;
+                    "
+                  ></div>
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 10px;
+                  height: 26px;
+                  border-radius: 8px;
+                  background: #005a9c;
+                "
+              ></div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="k"
+          style="
+            grid-column: 1;
+            grid-row: 2;
+            background: #fff;
+            border-color: #c6ecf5;
+            color: #0b2239;
+            border-radius: 24px;
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 22px;
+            "
+          >
+            <div
+              class="i"
+              style="margin: 0; background: #e3f6fa; color: #005a9c"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M3 9h18M9 21V9" />
+              </svg>
+            </div>
+            <span
+              style="
+                font: 600 11px Inter, sans-serif;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #4a6577;
+              "
+              >UI/UX</span
+            >
+          </div>
+          <h3 style="font-size: 30px; line-height: 1.05">Desain tampilan</h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              margin: 10px 0 18px;
+              color: #4a6577;
+              max-width: 250px;
+            "
+          >
+            Rancangan layar yang bisa dicoba dulu sebelum mulai dibuat.
+          </p>
+          <a
+            href="#"
+            style="
+              margin-top: auto;
+              display: inline-flex;
+              align-items: center;
+              gap: 8px;
+              font-size: 14px;
+              font-weight: 600;
+              color: #0b2239;
+              text-decoration: none;
+            "
+            >Konsultasikan<span
+              style="
+                width: 28px;
+                height: 28px;
+                border-radius: 50%;
+                background: #0b2239;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" /></svg></span
+          ></a>
+          <div
+            style="position: absolute; right: 28px; bottom: 28px; display: flex"
+          >
+            <i
+              style="
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                background: #a0e0ef;
+                border: 2px solid #fff;
+                margin-left: -10px;
+              "
+            ></i
+            ><i
+              style="
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                background: #60c1e5;
+                border: 2px solid #fff;
+                margin-left: -10px;
+              "
+            ></i
+            ><i
+              style="
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                background: #005a9c;
+                border: 2px solid #fff;
+                margin-left: -10px;
+              "
+            ></i>
+          </div>
+        </div>
+        <div
+          class="k"
+          style="
+            grid-column: 2;
+            grid-row: 2;
+            background: #fff;
+            border-color: #c6ecf5;
+            color: #0b2239;
+            border-radius: 24px;
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 22px;
+            "
+          >
+            <div
+              class="i"
+              style="margin: 0; background: #e3f6fa; color: #005a9c"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"
+                />
+              </svg>
+            </div>
+            <span
+              style="
+                font: 600 11px Inter, sans-serif;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #4a6577;
+              "
+              >API dan integrasi</span
+            >
+          </div>
+          <h3 style="font-size: 30px; line-height: 1.05">
+            Sambungan antar sistem
+          </h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              margin: 10px 0 18px;
+              color: #4a6577;
+              max-width: 250px;
+            "
+          >
+            Hubungkan website Anda dengan pembayaran, pengiriman, dan aplikasi
+            lain.
+          </p>
+          <a
+            href="#"
+            style="
+              margin-top: auto;
+              display: inline-flex;
+              align-items: center;
+              gap: 8px;
+              font-size: 14px;
+              font-weight: 600;
+              color: #0b2239;
+              text-decoration: none;
+            "
+            >Konsultasikan<span
+              style="
+                width: 28px;
+                height: 28px;
+                border-radius: 50%;
+                background: #0b2239;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" /></svg></span
+          ></a>
+          <div style="position: absolute; right: 24px; bottom: 24px">
+            <svg
+              width="120"
+              height="64"
+              viewBox="0 0 120 64"
+              aria-hidden="true"
+            >
+              <path
+                d="M14 48L60 16L106 48"
+                stroke="#60C1E5"
+                stroke-width="2"
+                fill="none"
+                stroke-dasharray="3 4"
+              />
+              <circle cx="14" cy="48" r="10" fill="#A0E0EF" />
+              <circle cx="60" cy="16" r="10" fill="#005A9C" />
+              <circle cx="106" cy="48" r="10" fill="#60C1E5" />
+            </svg>
+          </div>
+        </div>
+        <div
+          class="k"
+          style="
+            grid-column: 1;
+            grid-row: 3;
+            background: #fff;
+            border-color: #c6ecf5;
+            color: #0b2239;
+            border-radius: 24px;
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 22px;
+            "
+          >
+            <div
+              class="i"
+              style="margin: 0; background: #e3f6fa; color: #005a9c"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M7 18a4 4 0 01-.6-7.96A6 6 0 0118 9.5 4.3 4.3 0 0117.5 18H7z"
+                />
+              </svg>
+            </div>
+            <span
+              style="
+                font: 600 11px Inter, sans-serif;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #4a6577;
+              "
+              >Cloud dan DevOps</span
+            >
+          </div>
+          <h3 style="font-size: 30px; line-height: 1.05">
+            Hosting dan perawatan
+          </h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              margin: 10px 0 18px;
+              color: #4a6577;
+              max-width: 250px;
+            "
+          >
+            Website Anda tetap online, aman, dan berjalan lancar.
+          </p>
+          <a
+            href="#"
+            style="
+              margin-top: auto;
+              display: inline-flex;
+              align-items: center;
+              gap: 8px;
+              font-size: 14px;
+              font-weight: 600;
+              color: #0b2239;
+              text-decoration: none;
+            "
+            >Konsultasikan<span
+              style="
+                width: 28px;
+                height: 28px;
+                border-radius: 50%;
+                background: #0b2239;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" /></svg></span
+          ></a>
+          <div
+            style="
+              position: absolute;
+              right: 28px;
+              bottom: 28px;
+              display: flex;
+              align-items: center;
+              gap: 6px;
+              background: #e3f6fa;
+              color: #005a9c;
+              font: 600 12px Inter, sans-serif;
+              padding: 7px 12px;
+              border-radius: 99px;
+            "
+          >
+            <i
+              style="
+                width: 7px;
+                height: 7px;
+                border-radius: 50%;
+                background: #005a9c;
+              "
+            ></i
+            >Online
+          </div>
+        </div>
+        <div
+          class="k"
+          style="
+            grid-column: 2/4;
+            grid-row: 3;
+            background: #e3f6fa;
+            border-color: #c6ecf5;
+            color: #0b2239;
+            border-radius: 24px;
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 22px;
+            "
+          >
+            <div class="i" style="margin: 0; background: #fff; color: #005a9c">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" />
+              </svg>
+            </div>
+            <span
+              style="
+                font: 600 11px Inter, sans-serif;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #4a6577;
+              "
+              >AI dan otomatisasi</span
+            >
+          </div>
+          <h3 style="font-size: 36px; line-height: 1.05">Otomatisasi</h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              margin: 10px 0 18px;
+              color: #4a6577;
+              max-width: 250px;
+            "
+          >
+            Pekerjaan berulang dikerjakan otomatis, termasuk dengan bantuan AI.
+          </p>
+          <a
+            href="#"
+            style="
+              margin-top: auto;
+              display: inline-flex;
+              align-items: center;
+              gap: 8px;
+              font-size: 14px;
+              font-weight: 600;
+              color: #0b2239;
+              text-decoration: none;
+            "
+            >Konsultasikan<span
+              style="
+                width: 28px;
+                height: 28px;
+                border-radius: 50%;
+                background: #0b2239;
+                color: #e3f6fa;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" /></svg></span
+          ></a>
+          <div
+            style="
+              position: absolute;
+              right: 28px;
+              top: 50%;
+              margin-top: -28px;
+              display: flex;
+              align-items: center;
+            "
+          >
+            <div
+              style="
+                width: 56px;
+                height: 56px;
+                border-radius: 16px;
+                background: #fff;
+                color: #005a9c;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 10px 20px -12px rgba(0, 90, 156, 0.5);
+              "
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+              </svg>
+            </div>
+            <div style="width: 24px; height: 2px; background: #60c1e5"></div>
+            <div
+              style="
+                width: 56px;
+                height: 56px;
+                border-radius: 16px;
+                background: #005a9c;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 10px 20px -12px rgba(0, 90, 156, 0.5);
+              "
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"
+                />
+              </svg>
+            </div>
+            <div style="width: 24px; height: 2px; background: #60c1e5"></div>
+            <div
+              style="
+                width: 56px;
+                height: 56px;
+                border-radius: 16px;
+                background: #fff;
+                color: #005a9c;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 10px 20px -12px rgba(0, 90, 156, 0.5);
+              "
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12l5 5 9-10" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="background: #e3f6fa">
+      <div class="w" style="padding-top: 88px; padding-bottom: 96px">
+        <div
+          style="
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 40px;
+          "
+        >
+          <div>
+            <div
+              style="
+                font-size: 12px;
+                font-weight: 600;
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                color: #005a9c;
+                margin-bottom: 12px;
+              "
+            >
+              <span id="karya"></span>(02) Karya
+            </div>
+            <h2 style="font-size: clamp(36px, 5.2vw, 56px)">Contoh karya</h2>
+          </div>
+          <p
+            class="m"
+            style="
+              max-width: 340px;
+              font-size: 15px;
+              line-height: 1.6;
+              margin: 0;
+            "
+          >
+            Tiga konsep proyek untuk menunjukkan cara kami merancang dan
+            membangun.
+          </p>
+        </div>
+        <div
+          style="display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px"
+        >
+          <div
+            class="k"
+            style="
+              padding: 0;
+              overflow: hidden;
+              border-radius: 24px;
+              display: flex;
+              flex-direction: column;
+              grid-column: 1;
+              grid-row: 1/3;
+            "
+          >
+            <div
+              style="
+                position: relative;
+                height: 300px;
+                background: #60c1e5;
+                overflow: hidden;
+              "
+              aria-hidden="true"
+            >
+              <div
+                style="
+                  position: absolute;
+                  left: 7%;
+                  right: 24%;
+                  top: 36px;
+                  bottom: 0;
+                  background: #fff;
+                  border-radius: 14px 14px 0 0;
+                  padding: 14px;
+                  box-shadow: 0 24px 40px -20px rgba(0, 60, 110, 0.55);
+                  overflow: hidden;
+                "
+              >
+                <div style="display: flex; gap: 5px; margin-bottom: 12px">
+                  <i
+                    style="
+                      width: 8px;
+                      height: 8px;
+                      border-radius: 50%;
+                      background: #c6ecf5;
+                    "
+                  ></i
+                  ><i
+                    style="
+                      width: 8px;
+                      height: 8px;
+                      border-radius: 50%;
+                      background: #c6ecf5;
+                    "
+                  ></i
+                  ><i
+                    style="
+                      width: 8px;
+                      height: 8px;
+                      border-radius: 50%;
+                      background: #c6ecf5;
+                    "
+                  ></i>
+                </div>
+                <div
+                  style="
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                    gap: 10px;
+                  "
+                >
+                  <div>
+                    <div
+                      style="
+                        height: 64px;
+                        border-radius: 8px;
+                        background: #e3f6fa;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 70%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #c6ecf5;
+                        margin: 8px 0 4px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 40%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #005a9c;
+                        margin: 0 0 14px;
+                      "
+                    ></div>
+                  </div>
+                  <div>
+                    <div
+                      style="
+                        height: 64px;
+                        border-radius: 8px;
+                        background: #a0e0ef;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 70%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #c6ecf5;
+                        margin: 8px 0 4px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 40%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #005a9c;
+                        margin: 0 0 14px;
+                      "
+                    ></div>
+                  </div>
+                  <div>
+                    <div
+                      style="
+                        height: 64px;
+                        border-radius: 8px;
+                        background: #60c1e5;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 70%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #c6ecf5;
+                        margin: 8px 0 4px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 40%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #005a9c;
+                        margin: 0 0 14px;
+                      "
+                    ></div>
+                  </div>
+                  <div>
+                    <div
+                      style="
+                        height: 64px;
+                        border-radius: 8px;
+                        background: #a0e0ef;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 70%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #c6ecf5;
+                        margin: 8px 0 4px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 40%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #005a9c;
+                        margin: 0 0 14px;
+                      "
+                    ></div>
+                  </div>
+                  <div>
+                    <div
+                      style="
+                        height: 64px;
+                        border-radius: 8px;
+                        background: #e3f6fa;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 70%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #c6ecf5;
+                        margin: 8px 0 4px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 40%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #005a9c;
+                        margin: 0 0 14px;
+                      "
+                    ></div>
+                  </div>
+                  <div>
+                    <div
+                      style="
+                        height: 64px;
+                        border-radius: 8px;
+                        background: #e3f6fa;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 70%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #c6ecf5;
+                        margin: 8px 0 4px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 40%;
+                        height: 6px;
+                        border-radius: 4px;
+                        background: #005a9c;
+                        margin: 0 0 14px;
+                      "
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div
+                style="
+                  position: absolute;
+                  right: 6%;
+                  top: 78px;
+                  width: 112px;
+                  height: 230px;
+                  background: #0b2239;
+                  border-radius: 26px;
+                  padding: 5px;
+                  box-sizing: border-box;
+                  box-shadow: 0 24px 40px -20px rgba(11, 34, 57, 0.6);
+                "
+              >
+                <div
+                  style="
+                    height: 100%;
+                    background: #fff;
+                    border-radius: 21px;
+                    padding: 14px 9px;
+                    box-sizing: border-box;
+                    overflow: hidden;
+                  "
+                >
+                  <div
+                    style="
+                      width: 55%;
+                      height: 6px;
+                      border-radius: 4px;
+                      background: #0b2239;
+                      margin: 0 0 10px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      display: flex;
+                      gap: 6px;
+                      align-items: center;
+                      margin-bottom: 7px;
+                    "
+                  >
+                    <i
+                      style="
+                        width: 18px;
+                        height: 18px;
+                        border-radius: 5px;
+                        background: #a0e0ef;
+                      "
+                    ></i>
+                    <div style="flex: 1">
+                      <div
+                        style="
+                          width: 80%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #c6ecf5;
+                          margin: 0 0 3px;
+                        "
+                      ></div>
+                      <div
+                        style="
+                          width: 45%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #e3f6fa;
+                          margin: 0;
+                        "
+                      ></div>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      display: flex;
+                      gap: 6px;
+                      align-items: center;
+                      margin-bottom: 7px;
+                    "
+                  >
+                    <i
+                      style="
+                        width: 18px;
+                        height: 18px;
+                        border-radius: 5px;
+                        background: #60c1e5;
+                      "
+                    ></i>
+                    <div style="flex: 1">
+                      <div
+                        style="
+                          width: 80%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #c6ecf5;
+                          margin: 0 0 3px;
+                        "
+                      ></div>
+                      <div
+                        style="
+                          width: 45%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #e3f6fa;
+                          margin: 0;
+                        "
+                      ></div>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      display: flex;
+                      gap: 6px;
+                      align-items: center;
+                      margin-bottom: 7px;
+                    "
+                  >
+                    <i
+                      style="
+                        width: 18px;
+                        height: 18px;
+                        border-radius: 5px;
+                        background: #005a9c;
+                      "
+                    ></i>
+                    <div style="flex: 1">
+                      <div
+                        style="
+                          width: 80%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #c6ecf5;
+                          margin: 0 0 3px;
+                        "
+                      ></div>
+                      <div
+                        style="
+                          width: 45%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #e3f6fa;
+                          margin: 0;
+                        "
+                      ></div>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      margin-top: 8px;
+                      height: 22px;
+                      border-radius: 7px;
+                      background: #005a9c;
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div
+              style="
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                padding: 28px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                  margin-bottom: 14px;
+                "
+              >
+                <span
+                  style="
+                    font: 600 12px Inter, sans-serif;
+                    letter-spacing: 0.14em;
+                    color: #005a9c;
+                  "
+                  >01</span
+                ><span
+                  style="
+                    font: 600 11px Inter, sans-serif;
+                    letter-spacing: 0.08em;
+                    text-transform: uppercase;
+                    color: #005a9c;
+                    background: #e3f6fa;
+                    border-radius: 99px;
+                    padding: 5px 10px;
+                  "
+                  >Proyek konsep</span
+                >
+              </div>
+              <h3 style="font-size: 40px; line-height: 1.05">Toko online</h3>
+              <div class="m" style="font-size: 14px; margin: 8px 0 18px">
+                Website · E-commerce
+              </div>
+              <a
+                href="#"
+                style="
+                  margin-top: auto;
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 8px;
+                  font-size: 14px;
+                  font-weight: 600;
+                  text-decoration: none;
+                "
+                >Lihat konsep<span
+                  style="
+                    width: 28px;
+                    height: 28px;
+                    border-radius: 50%;
+                    background: #005a9c;
+                    color: #fff;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                  "
+                  ><svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6" /></svg></span
+              ></a>
+            </div>
+          </div>
+          <div
+            class="k"
+            style="
+              padding: 0;
+              overflow: hidden;
+              border-radius: 24px;
+              display: flex;
+              min-height: 230px;
+              grid-column: 2;
+            "
+          >
+            <div
+              style="
+                position: relative;
+                width: 210px;
+                flex: none;
+                background: #a0e0ef;
+                overflow: hidden;
+              "
+              aria-hidden="true"
+            >
+              <div
+                style="
+                  position: absolute;
+                  left: 50%;
+                  margin-left: -65px;
+                  top: 30px;
+                  width: 130px;
+                  height: 230px;
+                  background: #0b2239;
+                  border-radius: 26px;
+                  padding: 5px;
+                  box-sizing: border-box;
+                  box-shadow: 0 24px 40px -20px rgba(11, 34, 57, 0.6);
+                "
+              >
+                <div
+                  style="
+                    height: 100%;
+                    background: #fff;
+                    border-radius: 21px;
+                    padding: 14px 9px;
+                    box-sizing: border-box;
+                    overflow: hidden;
+                  "
+                >
+                  <div
+                    style="
+                      width: 55%;
+                      height: 6px;
+                      border-radius: 4px;
+                      background: #0b2239;
+                      margin: 0 0 10px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      display: flex;
+                      gap: 6px;
+                      align-items: center;
+                      margin-bottom: 7px;
+                    "
+                  >
+                    <i
+                      style="
+                        width: 18px;
+                        height: 18px;
+                        border-radius: 5px;
+                        background: #a0e0ef;
+                      "
+                    ></i>
+                    <div style="flex: 1">
+                      <div
+                        style="
+                          width: 80%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #c6ecf5;
+                          margin: 0 0 3px;
+                        "
+                      ></div>
+                      <div
+                        style="
+                          width: 45%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #e3f6fa;
+                          margin: 0;
+                        "
+                      ></div>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      display: flex;
+                      gap: 6px;
+                      align-items: center;
+                      margin-bottom: 7px;
+                    "
+                  >
+                    <i
+                      style="
+                        width: 18px;
+                        height: 18px;
+                        border-radius: 5px;
+                        background: #60c1e5;
+                      "
+                    ></i>
+                    <div style="flex: 1">
+                      <div
+                        style="
+                          width: 80%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #c6ecf5;
+                          margin: 0 0 3px;
+                        "
+                      ></div>
+                      <div
+                        style="
+                          width: 45%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #e3f6fa;
+                          margin: 0;
+                        "
+                      ></div>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      display: flex;
+                      gap: 6px;
+                      align-items: center;
+                      margin-bottom: 7px;
+                    "
+                  >
+                    <i
+                      style="
+                        width: 18px;
+                        height: 18px;
+                        border-radius: 5px;
+                        background: #005a9c;
+                      "
+                    ></i>
+                    <div style="flex: 1">
+                      <div
+                        style="
+                          width: 80%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #c6ecf5;
+                          margin: 0 0 3px;
+                        "
+                      ></div>
+                      <div
+                        style="
+                          width: 45%;
+                          height: 5px;
+                          border-radius: 4px;
+                          background: #e3f6fa;
+                          margin: 0;
+                        "
+                      ></div>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      margin-top: 8px;
+                      height: 22px;
+                      border-radius: 7px;
+                      background: #005a9c;
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div
+              style="
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                padding: 28px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                  margin-bottom: 14px;
+                "
+              >
+                <span
+                  style="
+                    font: 600 12px Inter, sans-serif;
+                    letter-spacing: 0.14em;
+                    color: #005a9c;
+                  "
+                  >02</span
+                ><span
+                  style="
+                    font: 600 11px Inter, sans-serif;
+                    letter-spacing: 0.08em;
+                    text-transform: uppercase;
+                    color: #005a9c;
+                    background: #e3f6fa;
+                    border-radius: 99px;
+                    padding: 5px 10px;
+                  "
+                  >Proyek konsep</span
+                >
+              </div>
+              <h3 style="font-size: 30px; line-height: 1.05">
+                Aplikasi pemesanan
+              </h3>
+              <div class="m" style="font-size: 14px; margin: 8px 0 18px">
+                Aplikasi mobile · Pemesanan
+              </div>
+              <a
+                href="#"
+                style="
+                  margin-top: auto;
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 8px;
+                  font-size: 14px;
+                  font-weight: 600;
+                  text-decoration: none;
+                "
+                >Lihat konsep<span
+                  style="
+                    width: 28px;
+                    height: 28px;
+                    border-radius: 50%;
+                    background: #005a9c;
+                    color: #fff;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                  "
+                  ><svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6" /></svg></span
+              ></a>
+            </div>
+          </div>
+          <div
+            class="k"
+            style="
+              padding: 0;
+              overflow: hidden;
+              border-radius: 24px;
+              display: flex;
+              min-height: 230px;
+              grid-column: 2;
+            "
+          >
+            <div
+              style="
+                position: relative;
+                width: 210px;
+                flex: none;
+                background: #005a9c;
+                overflow: hidden;
+              "
+              aria-hidden="true"
+            >
+              <div
+                style="
+                  position: absolute;
+                  left: 18px;
+                  right: -40px;
+                  top: 36px;
+                  bottom: 0;
+                  background: #fff;
+                  border-radius: 14px 0 0 0;
+                  padding: 14px;
+                  box-shadow: 0 24px 40px -20px rgba(0, 0, 0, 0.5);
+                  overflow: hidden;
+                "
+              >
+                <div style="display: flex; gap: 5px; margin-bottom: 14px">
+                  <i
+                    style="
+                      width: 8px;
+                      height: 8px;
+                      border-radius: 50%;
+                      background: #c6ecf5;
+                    "
+                  ></i
+                  ><i
+                    style="
+                      width: 8px;
+                      height: 8px;
+                      border-radius: 50%;
+                      background: #c6ecf5;
+                    "
+                  ></i
+                  ><i
+                    style="
+                      width: 8px;
+                      height: 8px;
+                      border-radius: 50%;
+                      background: #c6ecf5;
+                    "
+                  ></i>
+                </div>
+                <div
+                  style="
+                    width: 55%;
+                    height: 10px;
+                    border-radius: 4px;
+                    background: #0b2239;
+                    margin: 0 0 8px;
+                  "
+                ></div>
+                <div
+                  style="
+                    width: 40%;
+                    height: 10px;
+                    border-radius: 4px;
+                    background: #0b2239;
+                    margin: 0 0 12px;
+                  "
+                ></div>
+                <div
+                  style="
+                    width: 70%;
+                    height: 7px;
+                    border-radius: 4px;
+                    background: #c6ecf5;
+                    margin: 0 0 8px;
+                  "
+                ></div>
+                <div
+                  style="
+                    width: 50%;
+                    height: 7px;
+                    border-radius: 4px;
+                    background: #c6ecf5;
+                    margin: 0 0 12px;
+                  "
+                ></div>
+                <div
+                  style="
+                    width: 64px;
+                    height: 22px;
+                    border-radius: 6px;
+                    background: #005a9c;
+                    margin-bottom: 14px;
+                  "
+                ></div>
+                <div
+                  style="
+                    width: 120px;
+                    height: 80px;
+                    border-radius: 10px;
+                    background: #a0e0ef;
+                  "
+                ></div>
+              </div>
+            </div>
+            <div
+              style="
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                padding: 28px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                  margin-bottom: 14px;
+                "
+              >
+                <span
+                  style="
+                    font: 600 12px Inter, sans-serif;
+                    letter-spacing: 0.14em;
+                    color: #005a9c;
+                  "
+                  >03</span
+                ><span
+                  style="
+                    font: 600 11px Inter, sans-serif;
+                    letter-spacing: 0.08em;
+                    text-transform: uppercase;
+                    color: #005a9c;
+                    background: #e3f6fa;
+                    border-radius: 99px;
+                    padding: 5px 10px;
+                  "
+                  >Proyek konsep</span
+                >
+              </div>
+              <h3 style="font-size: 30px; line-height: 1.05">
+                Company profile
+              </h3>
+              <div class="m" style="font-size: 14px; margin: 8px 0 18px">
+                Website · Profil perusahaan
+              </div>
+              <a
+                href="#"
+                style="
+                  margin-top: auto;
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 8px;
+                  font-size: 14px;
+                  font-weight: 600;
+                  text-decoration: none;
+                "
+                >Lihat konsep<span
+                  style="
+                    width: 28px;
+                    height: 28px;
+                    border-radius: 50%;
+                    background: #005a9c;
+                    color: #fff;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                  "
+                  ><svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6" /></svg></span
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="w" style="padding-top: 88px; padding-bottom: 96px">
+      <div
+        style="
+          font-size: 12px;
+          font-weight: 600;
+          letter-spacing: 0.14em;
+          text-transform: uppercase;
+          color: #005a9c;
+          margin-bottom: 12px;
+        "
+      >
+        <span id="proses"></span>(03) Proses
+      </div>
+      <h2 style="font-size: clamp(36px, 5.2vw, 56px); margin-bottom: 40px">
+        Empat langkah, <em>tanpa kejutan</em>
+      </h2>
+      <div
+        style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px"
+      >
+        <div
+          class="k"
+          style="
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+            min-height: 340px;
+            padding: 26px;
+            border-radius: 24px;
+            background: #fff;
+            border-color: #c6ecf5;
+            color: #0b2239;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: flex-start;
+              margin-bottom: 22px;
+            "
+          >
+            <div
+              class="i"
+              style="margin: 0; background: #e3f6fa; color: #005a9c"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="M21 21l-4.3-4.3" />
+              </svg>
+            </div>
+            <span style="font: 400 56px/1 Instrument Serif, serif; opacity: 0.3"
+              >01</span
+            >
+          </div>
+          <h3 style="font-size: 28px; line-height: 1.05">Riset</h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              margin: 10px 0 18px;
+              color: #4a6577;
+            "
+          >
+            Memahami masalah, pengguna, dan target bisnis Anda.
+          </p>
+          <div
+            style="
+              margin-top: auto;
+              border-top: 1px solid rgba(11, 34, 57, 0.14);
+              padding-top: 14px;
+            "
+          >
+            <div
+              style="
+                font: 600 11px Inter, sans-serif;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #4a6577;
+                margin-bottom: 4px;
+              "
+            >
+              Hasil
+            </div>
+            <div style="font-size: 14px; font-weight: 500; margin-bottom: 12px">
+              Kebutuhan dan rencana kerja
+            </div>
+            <span
+              style="
+                font: 500 12px Inter, sans-serif;
+                border: 1px solid #4a6577;
+                color: #4a6577;
+                border-radius: 99px;
+                padding: 4px 10px;
+              "
+              >[X minggu]</span
+            >
+          </div>
+        </div>
+        <div
+          class="k"
+          style="
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+            min-height: 340px;
+            padding: 26px;
+            border-radius: 24px;
+            background: #e3f6fa;
+            border-color: #c6ecf5;
+            color: #0b2239;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: flex-start;
+              margin-bottom: 22px;
+            "
+          >
+            <div class="i" style="margin: 0; background: #fff; color: #005a9c">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z" />
+              </svg>
+            </div>
+            <span style="font: 400 56px/1 Instrument Serif, serif; opacity: 0.3"
+              >02</span
+            >
+          </div>
+          <h3 style="font-size: 28px; line-height: 1.05">Desain</h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              margin: 10px 0 18px;
+              color: #4a6577;
+            "
+          >
+            Prototipe dan arsitektur disepakati sebelum coding.
+          </p>
+          <div
+            style="
+              margin-top: auto;
+              border-top: 1px solid rgba(11, 34, 57, 0.14);
+              padding-top: 14px;
+            "
+          >
+            <div
+              style="
+                font: 600 11px Inter, sans-serif;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #4a6577;
+                margin-bottom: 4px;
+              "
+            >
+              Hasil
+            </div>
+            <div style="font-size: 14px; font-weight: 500; margin-bottom: 12px">
+              Prototipe dan arsitektur
+            </div>
+            <span
+              style="
+                font: 500 12px Inter, sans-serif;
+                border: 1px solid #4a6577;
+                color: #4a6577;
+                border-radius: 99px;
+                padding: 4px 10px;
+              "
+              >[X minggu]</span
+            >
+          </div>
+        </div>
+        <div
+          class="k"
+          style="
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+            min-height: 340px;
+            padding: 26px;
+            border-radius: 24px;
+            background: #a0e0ef;
+            border-color: #a0e0ef;
+            color: #0b2239;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: flex-start;
+              margin-bottom: 22px;
+            "
+          >
+            <div class="i" style="margin: 0; background: #fff; color: #005a9c">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" />
+              </svg>
+            </div>
+            <span style="font: 400 56px/1 Instrument Serif, serif; opacity: 0.3"
+              >03</span
+            >
+          </div>
+          <h3 style="font-size: 28px; line-height: 1.05">Pengembangan</h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              margin: 10px 0 18px;
+              color: #1b4b66;
+            "
+          >
+            Sprint pendek dengan demo rutin di setiap tahap.
+          </p>
+          <div
+            style="
+              margin-top: auto;
+              border-top: 1px solid rgba(11, 34, 57, 0.14);
+              padding-top: 14px;
+            "
+          >
+            <div
+              style="
+                font: 600 11px Inter, sans-serif;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #1b4b66;
+                margin-bottom: 4px;
+              "
+            >
+              Hasil
+            </div>
+            <div style="font-size: 14px; font-weight: 500; margin-bottom: 12px">
+              Demo di tiap sprint
+            </div>
+            <span
+              style="
+                font: 500 12px Inter, sans-serif;
+                border: 1px solid #1b4b66;
+                color: #1b4b66;
+                border-radius: 99px;
+                padding: 4px 10px;
+              "
+              >[X minggu]</span
+            >
+          </div>
+        </div>
+        <div
+          class="k"
+          style="
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+            min-height: 340px;
+            padding: 26px;
+            border-radius: 24px;
+            background: #005a9c;
+            border-color: #005a9c;
+            color: #fff;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: flex-start;
+              margin-bottom: 22px;
+            "
+          >
+            <div
+              class="i"
+              style="
+                margin: 0;
+                background: rgba(255, 255, 255, 0.16);
+                color: #fff;
+              "
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 21V4M5 4h12l-2 4 2 4H5" />
+              </svg>
+            </div>
+            <span style="font: 400 56px/1 Instrument Serif, serif; opacity: 0.3"
+              >04</span
+            >
+          </div>
+          <h3 style="font-size: 28px; line-height: 1.05">
+            Peluncuran dan dukungan
+          </h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              margin: 10px 0 18px;
+              color: #dcebf5;
+            "
+          >
+            Peluncuran, pemantauan, dan perbaikan berkelanjutan.
+          </p>
+          <div
+            style="
+              margin-top: auto;
+              border-top: 1px solid rgba(255, 255, 255, 0.3);
+              padding-top: 14px;
+            "
+          >
+            <div
+              style="
+                font: 600 11px Inter, sans-serif;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #dcebf5;
+                margin-bottom: 4px;
+              "
+            >
+              Hasil
+            </div>
+            <div style="font-size: 14px; font-weight: 500; margin-bottom: 12px">
+              Kode dan dokumentasi diserahkan
+            </div>
+            <span
+              style="
+                font: 500 12px Inter, sans-serif;
+                border: 1px solid #dcebf5;
+                color: #dcebf5;
+                border-radius: 99px;
+                padding: 4px 10px;
+              "
+              >[X minggu]</span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="background: #e3f6fa">
+      <div
+        class="w"
+        style="
+          padding-top: 88px;
+          padding-bottom: 96px;
+          display: grid;
+          grid-template-columns: 1fr 1.05fr;
+          gap: 64px;
+          align-items: center;
+        "
+      >
+        <div>
+          <div
+            style="
+              font-size: 12px;
+              font-weight: 600;
+              letter-spacing: 0.14em;
+              text-transform: uppercase;
+              color: #005a9c;
+              margin-bottom: 12px;
+            "
+          >
+            <span id="tentang"></span>(04) Tentang
+          </div>
+          <h2 style="font-size: clamp(46px, 6vw, 68px); line-height: 1">
+            Sandikara,<br /><em>pembuat kode.</em>
+          </h2>
+          <p
+            class="m"
+            style="
+              font-size: 17px;
+              line-height: 1.65;
+              max-width: 470px;
+              margin: 22px 0 0;
+            "
+          >
+            Nama kami berasal dari kata sandi (kode) dan kara (pembuat). Kami
+            percaya perangkat lunak yang baik lahir dari arsitektur yang jelas
+            dan komunikasi yang jujur.
+          </p>
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              gap: 12px;
+              flex-wrap: wrap;
+              margin-top: 28px;
+            "
+          >
+            <div
+              style="
+                background: #fff;
+                border: 1px solid #c6ecf5;
+                border-radius: 16px;
+                padding: 12px 18px;
+              "
+            >
+              <div style="font: 400 30px/1 Instrument Serif, serif">sandi</div>
+              <div class="m" style="font-size: 12px; margin-top: 4px">kode</div>
+            </div>
+            <span style="font-size: 24px; color: #005a9c">+</span>
+            <div
+              style="
+                background: #fff;
+                border: 1px solid #c6ecf5;
+                border-radius: 16px;
+                padding: 12px 18px;
+              "
+            >
+              <div style="font: 400 30px/1 Instrument Serif, serif">kara</div>
+              <div class="m" style="font-size: 12px; margin-top: 4px">
+                pembuat
+              </div>
+            </div>
+            <span style="font-size: 24px; color: #005a9c">=</span>
+            <div
+              style="
+                background: #005a9c;
+                color: #fff;
+                border-radius: 16px;
+                padding: 12px 18px;
+                font: 400 30px/1 Instrument Serif, serif;
+              "
+            >
+              sandikara
+            </div>
+          </div>
+        </div>
+        <div style="display: grid; gap: 12px">
+          <div
+            class="k"
+            style="
+              display: flex;
+              align-items: center;
+              gap: 16px;
+              padding: 18px 20px;
+              border-radius: 20px;
+            "
+          >
+            <div class="i" style="margin: 0; flex: none">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" />
+              </svg>
+            </div>
+            <div style="font-size: 15px; font-weight: 500; line-height: 1.4">
+              Kode terdokumentasi dan mudah diwariskan
+            </div>
+          </div>
+          <div
+            class="k"
+            style="
+              display: flex;
+              align-items: center;
+              gap: 16px;
+              padding: 18px 20px;
+              border-radius: 20px;
+            "
+          >
+            <div class="i" style="margin: 0; flex: none">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M3 17l6-6 4 4 8-8" />
+                <path d="M15 7h6v6" />
+              </svg>
+            </div>
+            <div style="font-size: 15px; font-weight: 500; line-height: 1.4">
+              Rilis bertahap dengan progres yang selalu terlihat
+            </div>
+          </div>
+          <div
+            class="k"
+            style="
+              display: flex;
+              align-items: center;
+              gap: 16px;
+              padding: 18px 20px;
+              border-radius: 20px;
+            "
+          >
+            <div class="i" style="margin: 0; flex: none">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <div style="font-size: 15px; font-weight: 500; line-height: 1.4">
+              Dukungan dan perawatan setelah peluncuran
+            </div>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px">
+            <div
+              class="k"
+              style="
+                border-radius: 20px;
+                display: flex;
+                align-items: center;
+                gap: 14px;
+                padding: 16px;
+              "
+            >
+              <div
+                style="
+                  width: 60px;
+                  height: 60px;
+                  border-radius: 50%;
+                  background: #a0e0ef;
+                  color: #005a9c;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  flex: none;
+                "
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 21c0-4 4-6 8-6s8 2 8 6" />
+                </svg>
+              </div>
+              <div>
+                <div style="font-weight: 600; font-size: 15px">[NAMA]</div>
+                <div class="m" style="font-size: 13px">[PERAN]</div>
+              </div>
+            </div>
+            <div
+              class="k"
+              style="
+                border-radius: 20px;
+                display: flex;
+                align-items: center;
+                gap: 14px;
+                padding: 16px;
+              "
+            >
+              <div
+                style="
+                  width: 60px;
+                  height: 60px;
+                  border-radius: 50%;
+                  background: #a0e0ef;
+                  color: #005a9c;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  flex: none;
+                "
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 21c0-4 4-6 8-6s8 2 8 6" />
+                </svg>
+              </div>
+              <div>
+                <div style="font-weight: 600; font-size: 15px">[NAMA]</div>
+                <div class="m" style="font-size: 13px">[PERAN]</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="w" style="padding-top: 88px; padding-bottom: 96px">
+      <div
+        style="
+          font-size: 12px;
+          font-weight: 600;
+          letter-spacing: 0.14em;
+          text-transform: uppercase;
+          color: #005a9c;
+          margin-bottom: 12px;
+        "
+      >
+        <span id="faq"></span>(05) FAQ
+      </div>
+      <h2 style="font-size: clamp(36px, 5.2vw, 56px); margin-bottom: 40px">
+        Pertanyaan yang sering diajukan
+      </h2>
+      <div
+        style="
+          display: grid;
+          grid-template-columns: 1.8fr 1fr;
+          gap: 32px;
+          align-items: start;
+        "
+      >
+        <div style="display: grid; gap: 10px">
+          <div class="q open">
+            <button class="qh" aria-expanded="true">
+              <h3>Apakah konsultasi awal benar-benar gratis?</h3>
+              <i class="pm"></i>
+            </button>
+            <div class="qa"><p>Ya, gratis.</p></div>
+          </div>
+          <div class="q">
+            <button class="qh" aria-expanded="false">
+              <h3>Berapa biaya membuat aplikasi?</h3>
+              <i class="pm"></i>
+            </button>
+            <div class="qa"><p>[Jawaban]</p></div>
+          </div>
+          <div class="q">
+            <button class="qh" aria-expanded="false">
+              <h3>Berapa lama pengerjaannya?</h3>
+              <i class="pm"></i>
+            </button>
+            <div class="qa"><p>[Jawaban]</p></div>
+          </div>
+          <div class="q">
+            <button class="qh" aria-expanded="false">
+              <h3>Siapa pemilik kode dan desainnya?</h3>
+              <i class="pm"></i>
+            </button>
+            <div class="qa"><p>[Jawaban]</p></div>
+          </div>
+          <div class="q">
+            <button class="qh" aria-expanded="false">
+              <h3>Apakah ada dukungan setelah peluncuran?</h3>
+              <i class="pm"></i>
+            </button>
+            <div class="qa"><p>[Jawaban]</p></div>
+          </div>
+          <div class="q">
+            <button class="qh" aria-expanded="false">
+              <h3>Bagaimana sistem pembayarannya?</h3>
+              <i class="pm"></i>
+            </button>
+            <div class="qa"><p>[Jawaban]</p></div>
+          </div>
+          <div class="q">
+            <button class="qh" aria-expanded="false">
+              <h3>Bagaimana jika ada revisi?</h3>
+              <i class="pm"></i>
+            </button>
+            <div class="qa"><p>[Jawaban]</p></div>
+          </div>
+          <div class="q">
+            <button class="qh" aria-expanded="false">
+              <h3>Apakah saya perlu paham teknis?</h3>
+              <i class="pm"></i>
+            </button>
+            <div class="qa"><p>[Jawaban]</p></div>
+          </div>
+        </div>
+        <div style="background: #a0e0ef; border-radius: 24px; padding: 28px">
+          <div class="i" style="background: #fff; margin-bottom: 20px">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12a8 8 0 01-11.6 7.1L3 21l1.9-5.6A8 8 0 1121 12z" />
+            </svg>
+          </div>
+          <h3 style="font-size: 32px; line-height: 1.05">
+            Belum ketemu jawabannya?
+          </h3>
+          <p
+            style="
+              font-size: 14px;
+              line-height: 1.55;
+              color: #1b4b66;
+              margin: 10px 0 22px;
+            "
+          >
+            Ceritakan kebutuhan Anda. Kami membalas paling lambat 1 jam di jam
+            kerja.
+          </p>
+          <a class="b" href="#" style="display: block"
+            >Jadwalkan konsultasi gratis</a
+          >
+        </div>
+      </div>
+    </div>
+    <div style="background: #005a9c; color: #fff">
+      <div
+        class="w"
+        style="
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 40px;
+          padding-top: 80px;
+          padding-bottom: 80px;
+        "
+      >
+        <h2
+          style="
+            font-size: clamp(36px, 5.2vw, 56px);
+            line-height: 1.05;
+            max-width: 640px;
+          "
+        >
+          Punya ide website atau aplikasi? Ceritakan ke kami.
+        </h2>
+        <a class="b" href="#" style="background: #fff; color: #005a9c"
+          >Jadwalkan konsultasi gratis</a
+        >
+      </div>
+    </div>
+    <footer
+      style="background: #fff; border-top: 1px solid #c6ecf5; overflow: hidden"
+    >
+      <div class="w" style="padding-top: 64px">
+        <div
+          style="
+            display: grid;
+            grid-template-columns: 1.6fr 1fr 1fr 1fr;
+            gap: 40px;
+          "
+        >
+          <div>
+            <div style="display: flex; align-items: center; gap: 10px">
+              <div
+                style="
+                  width: 24px;
+                  height: 24px;
+                  border-radius: 6px;
+                  background: #005a9c;
+                  color: #fff;
+                  font: 600 13px Inter, sans-serif;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                "
+              >
+                S
+              </div>
+              <span style="font: 400 28px Instrument Serif, serif"
+                >sandikara</span
+              >
+            </div>
+            <p
+              class="m"
+              style="font-size: 14px; line-height: 1.6; margin: 14px 0 0"
+            >
+              Software house Indonesia.<br />Jam kerja: [HARI KERJA],
+              09.00–17.00 WIB
+            </p>
+          </div>
+          <div>
+            <div
+              style="
+                font-size: 12px;
+                font-weight: 600;
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                color: #005a9c;
+                color: #4a6577;
+                margin-bottom: 12px;
+              "
+            >
+              Layanan
+            </div>
+            <a
+              href="#"
+              style="
+                display: block;
+                color: #0b2239;
+                font-size: 14px;
+                text-decoration: none;
+                padding: 6px 0;
+              "
+              >Website</a
+            ><a
+              href="#"
+              style="
+                display: block;
+                color: #0b2239;
+                font-size: 14px;
+                text-decoration: none;
+                padding: 6px 0;
+              "
+              >Aplikasi mobile</a
+            ><a
+              href="#"
+              style="
+                display: block;
+                color: #0b2239;
+                font-size: 14px;
+                text-decoration: none;
+                padding: 6px 0;
+              "
+              >Desain tampilan</a
+            ><a
+              href="#"
+              style="
+                display: block;
+                color: #0b2239;
+                font-size: 14px;
+                text-decoration: none;
+                padding: 6px 0;
+              "
+              >Hosting dan perawatan</a
+            >
+          </div>
+          <div>
+            <div
+              style="
+                font-size: 12px;
+                font-weight: 600;
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                color: #005a9c;
+                color: #4a6577;
+                margin-bottom: 12px;
+              "
+            >
+              Perusahaan
+            </div>
+            <a
+              href="#"
+              style="
+                display: block;
+                color: #0b2239;
+                font-size: 14px;
+                text-decoration: none;
+                padding: 6px 0;
+              "
+              >Tentang</a
+            ><a
+              href="#"
+              style="
+                display: block;
+                color: #0b2239;
+                font-size: 14px;
+                text-decoration: none;
+                padding: 6px 0;
+              "
+              >Karya</a
+            ><a
+              href="#"
+              style="
+                display: block;
+                color: #0b2239;
+                font-size: 14px;
+                text-decoration: none;
+                padding: 6px 0;
+              "
+              >Proses</a
+            ><a
+              href="#"
+              style="
+                display: block;
+                color: #0b2239;
+                font-size: 14px;
+                text-decoration: none;
+                padding: 6px 0;
+              "
+              >FAQ</a
+            >
+          </div>
+          <div>
+            <div
+              style="
+                font-size: 12px;
+                font-weight: 600;
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                color: #005a9c;
+                color: #4a6577;
+                margin-bottom: 12px;
+              "
+            >
+              Kontak
+            </div>
+            <a
+              href="#"
+              style="
+                display: block;
+                color: #0b2239;
+                font-size: 14px;
+                text-decoration: none;
+                padding: 6px 0;
+              "
+              >[EMAIL]</a
+            ><a
+              href="#"
+              style="
+                display: block;
+                color: #0b2239;
+                font-size: 14px;
+                text-decoration: none;
+                padding: 6px 0;
+              "
+              >[WHATSAPP]</a
+            >
+          </div>
+        </div>
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+            font-size: 13px;
+            color: #4a6577;
+            border-top: 1px solid #e3f6fa;
+            margin-top: 40px;
+            padding: 20px 0;
+          "
+        >
+          © 2026 Sandikara<a href="#">Kebijakan privasi</a>
+        </div>
+      </div>
+      <div
+        aria-hidden="true"
+        style="
+          font: 400 240px/0.8 Instrument Serif, serif;
+          color: #e3f6fa;
+          text-align: center;
+          white-space: nowrap;
+          margin-bottom: -30px;
+          user-select: none;
+        "
+      >
+        sandikara
+      </div>
+    </footer>
+    <button
+      id="fab"
+      class="b"
+      aria-expanded="false"
+      aria-controls="chat"
+      style="
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        z-index: 60;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        box-shadow: 0 14px 30px -12px rgba(0, 90, 156, 0.5);
+      "
+    >
+      <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M21 12a8 8 0 01-11.6 7.1L3 21l1.9-5.6A8 8 0 1121 12z" /></svg
+      >Chat dengan kami
+    </button>
+    <div
+      id="chat"
+      role="dialog"
+      aria-label="Asisten Sandikara"
+      hidden
+      style="
+        position: fixed;
+        right: 20px;
+        bottom: 84px;
+        z-index: 60;
+        width: min(400px, calc(100vw - 24px));
+        height: min(640px, calc(100dvh - 110px));
+      "
+    >
+      <div
+        style="
+          width: 400px;
+          height: 640px;
+          box-sizing: border-box;
+          background: #fff;
+          border: 1px solid #c6ecf5;
+          border-radius: 16px;
+          display: flex;
+          flex-direction: column;
+          overflow: hidden;
+        "
+      >
+        <div
+          style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 20px;
+            border-bottom: 1px solid #c6ecf5;
+          "
+        >
+          <div
+            style="
+              width: 28px;
+              height: 28px;
+              border-radius: 7px;
+              background: #005a9c;
+              color: #fff;
+              font: 600 14px Inter;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+          >
+            S
+          </div>
+          <div style="flex: 1">
+            <h3 style="font-size: 22px">Asisten Sandikara</h3>
+            <div class="m" style="font-size: 12px">
+              Dijawab AI · tim membalas dalam 1 jam kerja
+            </div>
+          </div>
+          <button
+            class="c"
+            aria-label="Tutup"
+            style="width: 44px; padding: 0; border: 0"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#0B2239"
+              stroke-width="2.5"
+              aria-hidden="true"
+            >
+              <path d="M5 5l14 14M19 5L5 19" />
+            </svg>
+          </button>
+        </div>
+        <div
+          style="
+            flex: 1;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            background: #f5fbfd;
+          "
+        >
+          <div
+            style="
+              align-self: flex-end;
+              max-width: 78%;
+              background: #005a9c;
+              color: #fff;
+              padding: 12px 16px;
+              border-radius: 16px 16px 4px 16px;
+              font-size: 15px;
+              line-height: 1.45;
+            "
+          >
+            Saya ingin membuat aplikasi pemesanan untuk toko saya.
+          </div>
+          <div
+            style="
+              align-self: flex-start;
+              max-width: 82%;
+              background: #e3f6fa;
+              padding: 12px 16px;
+              border-radius: 16px 16px 16px 4px;
+              font-size: 15px;
+              line-height: 1.45;
+            "
+          >
+            Menarik! 🙌 Supaya arahnya tepat: aplikasi ini untuk web, mobile,
+            atau keduanya?
+          </div>
+          <div style="display: flex; gap: 8px">
+            <button class="c s">
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                aria-hidden="true"
+              >
+                <path d="M5 12l5 5 9-10" />
+              </svg>
+              Web</button
+            ><button class="c x">Mobile</button
+            ><button class="c x">Keduanya</button>
+          </div>
+          <div
+            style="
+              align-self: flex-end;
+              background: #005a9c;
+              color: #fff;
+              padding: 12px 18px;
+              border-radius: 16px 16px 4px 16px;
+              font-size: 15px;
+            "
+          >
+            Web
+          </div>
+          <div
+            style="
+              align-self: flex-start;
+              background: #e3f6fa;
+              padding: 16px 18px;
+              border-radius: 16px 16px 16px 4px;
+              display: flex;
+              gap: 6px;
+            "
+            aria-label="Mengetik"
+          >
+            <i
+              style="
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background: #6b8a9c;
+              "
+            ></i
+            ><i
+              style="
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background: #60c1e5;
+              "
+            ></i
+            ><i
+              style="
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background: #a0e0ef;
+              "
+            ></i>
+          </div>
+        </div>
+        <div style="padding: 16px 20px; border-top: 1px solid #c6ecf5">
+          <a href="#" style="font-size: 14px; font-weight: 600"
+            >Langsung isi form</a
+          >
+          <div style="display: flex; gap: 8px; margin: 10px 0">
+            <div
+              style="
+                flex: 1;
+                height: 44px;
+                box-sizing: border-box;
+                border: 1px solid #6b8a9c;
+                border-radius: 8px;
+                padding: 0 14px;
+                display: flex;
+                align-items: center;
+                font-size: 15px;
+                color: #4a6577;
+              "
+            >
+              Tulis pesan...
+            </div>
+            <button
+              class="b"
+              aria-label="Kirim"
+              style="width: 44px; padding: 0"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#fff"
+                stroke-width="2.5"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+          <div class="m" style="font-size: 12px; line-height: 1.4">
+            Percakapan dapat disimpan untuk menindaklanjuti permintaan Anda.
+            <a href="#">Kebijakan privasi</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script>
+      const $ = (s, r = document) => r.querySelector(s),
+        $$ = (s, r = document) => [...r.querySelectorAll(s)];
+      const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const nb = $(".nb"),
+        mn = $(".mn");
+      mn.onclick = () => {
+        const o = nb.classList.toggle("open");
+        mn.setAttribute("aria-expanded", o);
+      };
+      $$(".nb nav a").forEach((a) =>
+        a.addEventListener("click", () => {
+          nb.classList.remove("open");
+          mn.setAttribute("aria-expanded", false);
+        })
+      );
+      const nl = $$(".nb nav a"),
+        pill = $(".nb .pill"),
+        nv = $(".nb nav");
+      let act = null;
+      const mv = (a) => {
+        if (a && getComputedStyle(nv).display !== "none")
+          gsap.to(pill, {
+            x: a.offsetLeft,
+            width: a.offsetWidth,
+            opacity: 1,
+            duration: RM ? 0 : 0.5,
+            ease: "expo.out",
+          });
+      };
+      const hide = () => gsap.to(pill, { opacity: 0, duration: RM ? 0 : 0.2 });
+      const setA = (a) => {
+        act = a;
+        nl.forEach((x) => x.classList.toggle("on", x === a));
+        a ? mv(a) : hide();
+      };
+      nl.forEach((a) => a.addEventListener("mouseenter", () => mv(a)));
+      nv.addEventListener("mouseleave", () => (act ? mv(act) : hide()));
+      const io = new IntersectionObserver(
+        (es) =>
+          es.forEach((e) => {
+            if (e.isIntersecting)
+              setA(nl.find((a) => a.hash === "#" + e.target.dataset.s));
+          }),
+        { rootMargin: "-35% 0px -55% 0px" }
+      );
+      ["layanan", "karya", "proses", "tentang"].forEach((id) => {
+        const t = document.getElementById(id).closest(".w");
+        t.dataset.s = id;
+        io.observe(t);
+      });
+      const tg = (q, o, an) => {
+        q.classList.toggle("open", o);
+        $(".qh", q).setAttribute("aria-expanded", o);
+        const a = $(".qa", q);
+        an && !RM
+          ? gsap.to(a, {
+              height: o ? "auto" : 0,
+              duration: 0.45,
+              ease: "power3.inOut",
+            })
+          : gsap.set(a, { height: o ? "auto" : 0 });
+      };
+      const qs = $$(".q");
+      qs.forEach((q, i) => {
+        tg(q, i === 0, 0);
+        $(".qh", q).onclick = () => {
+          const o = !q.classList.contains("open");
+          qs.forEach((x) => tg(x, x === q && o, 1));
+        };
+      });
+      const ch = $("#chat"),
+        fab = $("#fab");
+      const open = (o) => {
+        ch.hidden = !o;
+        fab.setAttribute("aria-expanded", o);
+        if (o && !RM) {
+          gsap.fromTo(
+            ch,
+            { y: 24, opacity: 0, scale: 0.96 },
+            { y: 0, opacity: 1, scale: 1, duration: 0.45, ease: "expo.out" }
+          );
+          gsap.fromTo(
+            $$('#chat [style*="gap:14px"]>*'),
+            { y: 14, opacity: 0 },
+            {
+              y: 0,
+              opacity: 1,
+              duration: 0.45,
+              stagger: 0.35,
+              delay: 0.25,
+              ease: "power3.out",
+            }
+          );
+          gsap.fromTo(
+            '#chat [aria-label="Mengetik"] i',
+            { y: 0 },
+            {
+              y: -5,
+              duration: 0.3,
+              repeat: -1,
+              yoyo: true,
+              stagger: 0.1,
+              ease: "sine.inOut",
+            }
+          );
+        }
+      };
+      fab.onclick = () => open(ch.hidden);
+      $('#chat [aria-label="Tutup"]').onclick = () => open(false);
+      document.addEventListener(
+        "keydown",
+        (e) => e.key === "Escape" && open(false)
+      );
+      if (!RM) {
+        gsap.registerPlugin(ScrollTrigger);
+        const h1 = $("h1");
+        h1.innerHTML = h1.innerHTML
+          .split("<br>")
+          .map((l) => `<span class="ln"><span>${l}</span></span>`)
+          .join("");
+        $("h1 em").insertAdjacentHTML("beforeend", "<i></i>");
+        const hp = [...h1.parentElement.children].slice(1),
+          [c0, w0, p0, k1, k2] = $(
+            '[style*="width:520px;height:440px"]'
+          ).children;
+        const bars = $$('i[style*="3px 3px 0 0"]', w0),
+          line = $$("svg path", w0)[1];
+        line.setAttribute("pathLength", 1);
+        line.style.strokeDasharray = 1;
+        gsap
+          .timeline({ defaults: { ease: "power3.out" } })
+          .fromTo(
+            "h1 .ln>span",
+            { yPercent: 110 },
+            { yPercent: 0, duration: 0.9, ease: "expo.out", stagger: 0.12 }
+          )
+          .fromTo(
+            "h1 em i",
+            { scaleX: 0 },
+            { scaleX: 1, duration: 0.7 },
+            "-=.3"
+          )
+          .fromTo(
+            hp,
+            { y: 20, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.7, stagger: 0.1 },
+            "-=.6"
+          )
+          .fromTo(
+            c0,
+            { scale: 0.7, opacity: 0 },
+            { scale: 1, opacity: 1, duration: 0.9 },
+            0.2
+          )
+          .fromTo(
+            [w0, p0],
+            { y: 50, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.9, stagger: 0.12 },
+            0.3
+          )
+          .fromTo(
+            bars,
+            { scaleY: 0, transformOrigin: "50% 100%" },
+            { scaleY: 1, duration: 0.7, stagger: 0.1 },
+            0.9
+          )
+          .fromTo(
+            line,
+            { strokeDashoffset: 1 },
+            { strokeDashoffset: 0, duration: 1, ease: "power2.inOut" },
+            1
+          )
+          .fromTo(
+            [k1, k2],
+            { scale: 0.5, opacity: 0 },
+            {
+              scale: 1,
+              opacity: 1,
+              duration: 0.5,
+              ease: "back.out(2.2)",
+              stagger: 0.15,
+            },
+            1.1
+          )
+          .add(() => {
+            gsap.to(k1, {
+              y: -8,
+              duration: 2.2,
+              yoyo: true,
+              repeat: -1,
+              ease: "sine.inOut",
+            });
+            gsap.to(k2, {
+              y: 8,
+              duration: 2.6,
+              yoyo: true,
+              repeat: -1,
+              ease: "sine.inOut",
+            });
+          });
+        const rv = (t, tr, o = {}) =>
+          gsap.from(t, {
+            y: 32,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power3.out",
+            stagger: 0.1,
+            ...o,
+            scrollTrigger: { trigger: tr, start: "top 85%", once: true },
+          });
+        $$("h2").forEach((h) => rv(h, h));
+        const st = $('[style*="padding-top:8px"]');
+        rv(st.firstElementChild.children, st);
+        const bt = $('[style*="grid-auto-rows"]');
+        rv(bt.children, bt);
+        const kr = $('[style*="1.25fr 1fr"]');
+        rv(kr.children, kr);
+        const pg = $('[style*="repeat(4,1fr)"]');
+        pg.insertAdjacentHTML("beforebegin", '<div class="prog"><i></i></div>');
+        rv(pg.children, pg, { stagger: 0.14 });
+        gsap.fromTo(
+          ".prog i",
+          { scaleX: 0 },
+          {
+            scaleX: 1,
+            ease: "none",
+            scrollTrigger: {
+              trigger: pg,
+              start: "top 75%",
+              end: "bottom 60%",
+              scrub: 0.6,
+            },
+          }
+        );
+        const ta = $('[style*="1fr 1.05fr"]');
+        rv(ta.children[0].children, ta);
+        rv(ta.children[1].children, ta, { x: 40, y: 0 });
+        const eq = $('[style*="margin-top:28px"]');
+        rv(eq.children, eq, {
+          scale: 0.8,
+          y: 0,
+          stagger: 0.15,
+          ease: "back.out(2)",
+        });
+        rv(qs, qs[0]);
+        rv(
+          $('[style*="background:#A0E0EF;border-radius:24px;padding:28px"]'),
+          qs[0]
+        );
+        const cta = $('[style*="background:#005A9C;color:#fff"] .w');
+        rv(cta.children, cta);
+        rv($('[style*="font:400 240px"]'), $("footer"), { y: 60 });
+        $$("a.b").forEach((b) => {
+          const qx = gsap.quickTo(b, "x", { duration: 0.5, ease: "power3" }),
+            qy = gsap.quickTo(b, "y", { duration: 0.5, ease: "power3" });
+          b.addEventListener("mousemove", (e) => {
+            const r = b.getBoundingClientRect();
+            qx((e.clientX - r.left - r.width / 2) * 0.18);
+            qy((e.clientY - r.top - r.height / 2) * 0.28);
+          });
+          b.addEventListener("mouseleave", () => {
+            qx(0);
+            qy(0);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>

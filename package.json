@@ -1,0 +1,20 @@
+{
+  "name": "sandikara",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sandikara website rebuild - Vanilla HTML/CSS/JS with a serverless Gemini proxy.",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0"
+  },
+  "devDependencies": {
+    "vercel": "^68.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

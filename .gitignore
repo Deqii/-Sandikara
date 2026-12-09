@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+.vercel/
+
+# Legacy single-file prototype backup (reference only)
+legacy/
+
+# OS / editor
+.DS_Store
+Thumbs.db
