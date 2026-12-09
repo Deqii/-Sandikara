@@ -894,46 +894,23 @@
               Dijawab AI · tim membalas dalam 1 jam kerja
             </div>
 </div>
-<button aria-label="Tutup" class="c chat__box-8">
+<button aria-label="Tutup" class="c chat__box-8" id="chat-close" type="button">
 <svg aria-hidden="true" fill="none" height="16" stroke="#0B2239" stroke-width="2.5" viewbox="0 0 24 24" width="16">
 <path d="M5 5l14 14M19 5L5 19"></path>
 </svg>
 </button>
 </div>
-<div class="chat__flex-9 chat__messages">
-<div class="chat__text-10">
-            Saya ingin membuat aplikasi pemesanan untuk toko saya.
-          </div>
-<div class="chat__text-11">
-            Menarik! 🙌 Supaya arahnya tepat: aplikasi ini untuk web, mobile,
-            atau keduanya?
-          </div>
-<div class="chat__flex-12">
-<button class="c s">
-<svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="14">
-<path d="M5 12l5 5 9-10"></path>
-</svg>
-              Web</button><button class="c x">Mobile</button><button class="c x">Keduanya</button>
-</div>
-<div class="chat__text-13">
-            Web
-          </div>
-<div aria-label="Mengetik" class="chat__flex-14">
-<i class="chat__box-15"></i><i class="chat__box-16"></i><i class="chat__box-17"></i>
-</div>
-</div>
+<div aria-live="polite" aria-relevant="additions text" class="chat__messages" id="chat-messages" role="log"></div>
 <div class="chat__box-18">
-<a class="chat__text-19" data-modal="consult" href="#">Langsung isi form</a>
-<div class="chat__flex-20">
-<div class="chat__flex-21">
-              Tulis pesan...
-            </div>
-<button aria-label="Kirim" class="b chat__box-22">
+<a class="chat__text-19" data-modal="consult" href="#" id="chat-consult">Langsung isi form</a>
+<form class="chat__form" id="chat-form">
+<input aria-label="Tulis pesan" autocomplete="off" class="chat__input" id="chat-input" name="message" placeholder="Tulis pesan..." type="text"/>
+<button aria-label="Kirim" class="b chat__box-22" type="submit">
 <svg aria-hidden="true" fill="none" height="18" stroke="#fff" stroke-width="2.5" viewbox="0 0 24 24" width="18">
 <path d="M5 12h14M13 6l6 6-6 6"></path>
 </svg>
 </button>
-</div>
+</form>
 <div class="m chat__text-23">
             Percakapan dapat disimpan untuk menindaklanjuti permintaan Anda.
             <a data-modal="privacy" href="#">Kebijakan privasi</a>
@@ -1057,54 +1034,6 @@
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script>
-      const $ = (s, r = document) => r.querySelector(s),
-        $$ = (s, r = document) => [...r.querySelectorAll(s)];
-      const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const ch = $("#chat"),
-        fab = $("#fab");
-      const open = (o) => {
-        ch.hidden = !o;
-        fab.setAttribute("aria-expanded", o);
-        if (o && !RM) {
-          gsap.fromTo(
-            ch,
-            { y: 24, opacity: 0, scale: 0.96 },
-            { y: 0, opacity: 1, scale: 1, duration: 0.45, ease: "expo.out" }
-          );
-          gsap.fromTo(
-            $$('#chat .chat__messages>*'),
-            { y: 14, opacity: 0 },
-            {
-              y: 0,
-              opacity: 1,
-              duration: 0.45,
-              stagger: 0.35,
-              delay: 0.25,
-              ease: "power3.out",
-            }
-          );
-          gsap.fromTo(
-            '#chat [aria-label="Mengetik"] i',
-            { y: 0 },
-            {
-              y: -5,
-              duration: 0.3,
-              repeat: -1,
-              yoyo: true,
-              stagger: 0.1,
-              ease: "sine.inOut",
-            }
-          );
-        }
-      };
-      fab.onclick = () => open(ch.hidden);
-      $('#chat [aria-label="Tutup"]').onclick = () => open(false);
-      document.addEventListener(
-        "keydown",
-        (e) => e.key === "Escape" && open(false)
-      );
-    </script>
 <script src="js/main.js" type="module"></script>
 </body>
 </html>
