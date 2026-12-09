@@ -12,6 +12,9 @@ const required = [
   "css/components.css",
   "css/sections.css",
   "css/responsive.css",
+  "css/chat.css",
+  "js/chatbot.js",
+  "api/chat.js",
 ];
 let failed = false;
 

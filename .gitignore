@@ -16,3 +16,6 @@ legacy/
 # OS / editor
 .DS_Store
 Thumbs.db
+
+# Superpowers scratch
+.superpowers/

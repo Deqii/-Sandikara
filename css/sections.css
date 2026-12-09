@@ -475,27 +475,4 @@ h1 em i {
 .footer__text-20 { display: block; color: var(--color-navy); font-size: 14px; text-decoration: none; padding: 6px 0; }
 .footer__flex-21 { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--color-muted); border-top: 1px solid var(--color-sky-pale); margin-top: 40px; padding: 20px 0; }
 .footer__text-22 { font: 400 240px/0.8 var(--font-serif); color: var(--color-sky-pale); text-align: center; white-space: nowrap; margin-bottom: -30px; user-select: none; }
-.fab__box-1 { position: fixed; right: 20px; bottom: 20px; z-index: 60; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; box-shadow: 0 14px 30px -12px rgba(0, 90, 156, 0.5); }
-.chat__box-1 { position: fixed; right: 20px; bottom: 84px; z-index: 60; width: min(400px, calc(100vw - 24px)); height: min(640px, calc(100dvh - 110px)); }
-.chat__flex-2 { width: 400px; height: 640px; box-sizing: border-box; background: var(--color-white); border: 1px solid var(--color-border); border-radius: 16px; display: flex; flex-direction: column; overflow: hidden; }
-.chat__flex-3 { display: flex; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--color-border); }
-.chat__flex-4 { width: 28px; height: 28px; border-radius: 7px; background: var(--color-blue); color: var(--color-white); font: 600 14px Inter; display: flex; align-items: center; justify-content: center; }
-.chat__box-5 { flex: 1; }
-.chat__text-6 { font-size: 22px; }
-.chat__text-7 { font-size: 12px; }
-.chat__box-8 { width: 44px; padding: 0; border: 0; }
-.chat__flex-9 { flex: 1; padding: 20px; display: flex; flex-direction: column; gap: 14px; background: var(--color-bg); }
-.chat__text-10 { align-self: flex-end; max-width: 78%; background: var(--color-blue); color: var(--color-white); padding: 12px 16px; border-radius: 16px 16px 4px 16px; font-size: 15px; line-height: 1.45; }
-.chat__text-11 { align-self: flex-start; max-width: 82%; background: var(--color-sky-pale); padding: 12px 16px; border-radius: 16px 16px 16px 4px; font-size: 15px; line-height: 1.45; }
-.chat__flex-12 { display: flex; gap: 8px; }
-.chat__text-13 { align-self: flex-end; background: var(--color-blue); color: var(--color-white); padding: 12px 18px; border-radius: 16px 16px 4px 16px; font-size: 15px; }
-.chat__flex-14 { align-self: flex-start; background: var(--color-sky-pale); padding: 16px 18px; border-radius: 16px 16px 16px 4px; display: flex; gap: 6px; }
-.chat__box-15 { width: 8px; height: 8px; border-radius: 50%; background: var(--color-control-border); }
-.chat__box-16 { width: 8px; height: 8px; border-radius: 50%; background: var(--color-sky); }
-.chat__box-17 { width: 8px; height: 8px; border-radius: 50%; background: var(--color-sky-soft); }
-.chat__box-18 { padding: 16px 20px; border-top: 1px solid var(--color-border); }
-.chat__text-19 { font-size: 14px; font-weight: 600; }
-.chat__flex-20 { display: flex; gap: 8px; margin: 10px 0; }
-.chat__flex-21 { flex: 1; height: 44px; box-sizing: border-box; border: 1px solid var(--color-control-border); border-radius: 8px; padding: 0 14px; display: flex; align-items: center; font-size: 15px; color: var(--color-muted); }
-.chat__box-22 { width: 44px; padding: 0; }
-.chat__text-23 { font-size: 12px; line-height: 1.4; }
+
