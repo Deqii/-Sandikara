@@ -1,0 +1,162 @@
+@media (max-width: 899px) {
+  .w {
+    padding-left: var(--container-gutter-sm);
+    padding-right: var(--container-gutter-sm);
+  }
+
+  .section {
+    padding-top: var(--section-space-top-sm);
+    padding-bottom: var(--section-space-bottom-sm);
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 40px;
+    padding-bottom: 48px;
+  }
+
+  .highlights,
+  .services__grid,
+  .works__grid,
+  .about__grid,
+  .faq__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process__steps,
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .service,
+  .service--feature,
+  .service--tall,
+  .service--wide {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .service--feature {
+    padding-bottom: 210px;
+  }
+
+  .service--tall {
+    padding-bottom: 230px;
+  }
+
+  .service--wide {
+    padding-bottom: 120px;
+  }
+
+  .about__grid {
+    gap: 32px;
+  }
+
+  .section__head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .hero__actions {
+    flex-wrap: wrap;
+  }
+
+  .hero__visual {
+    zoom: 0.8;
+  }
+
+  .hero__badges {
+    top: auto;
+    bottom: 28px;
+    margin-top: 0;
+  }
+
+  .works__preview {
+    height: 230px;
+  }
+
+  .process__step {
+    min-height: 0;
+  }
+
+  .works__media {
+    width: 120px;
+  }
+
+  .works__phone {
+    width: 90px;
+    height: 160px;
+    margin-left: -45px;
+  }
+
+  .footer__wordmark {
+    font-size: 104px;
+  }
+
+  .site-nav {
+    display: none;
+  }
+
+  .site-nav.is-open {
+    display: flex;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(100% + 8px);
+    flex-direction: column;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    padding: 8px;
+    box-shadow: var(--shadow-menu);
+    z-index: 20;
+  }
+
+  .nav-pill {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .nav-cta {
+    margin-left: auto;
+    padding: 6px 6px 6px 16px;
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .site-navbar {
+    padding-left: 16px;
+  }
+
+  .nav-label--lg {
+    display: none;
+  }
+
+  .nav-label--sm {
+    display: inline;
+  }
+
+  .qh {
+    padding: 14px 18px;
+  }
+
+  .qh h3 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .process__steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero__visual {
+    zoom: 0.64;
+  }
+}

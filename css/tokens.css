@@ -1,0 +1,54 @@
+:root {
+  --color-navy: #0b2239;
+  --color-blue: #005a9c;
+  --color-blue-dark: #004b82;
+  --color-sky: #60c1e5;
+  --color-sky-soft: #a0e0ef;
+  --color-sky-pale: #e3f6fa;
+  --color-bg: #f5fbfd;
+  --color-border: #c6ecf5;
+  --color-border-soft: #dcebf5;
+  --color-muted: #4a6577;
+  --color-muted-strong: #1b4b66;
+  --color-control-border: #6b8a9c;
+  --color-white: #ffffff;
+
+  --font-sans: Inter, sans-serif;
+  --font-serif: "Instrument Serif", serif;
+
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 15px;
+  --text-md: 18px;
+
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-pill: 99px;
+  --radius-circle: 50%;
+
+  --shadow-card: 0 1px 2px rgba(11, 34, 57, 0.04),
+    0 18px 36px -22px rgba(0, 90, 156, 0.3);
+  --shadow-nav: 0 14px 34px -18px rgba(0, 90, 156, 0.35);
+  --shadow-menu: 0 18px 36px -18px rgba(0, 90, 156, 0.4);
+  --shadow-float: 0 18px 36px -22px rgba(0, 90, 156, 0.3);
+  --shadow-icon: 0 10px 20px -12px rgba(0, 90, 156, 0.5);
+  --shadow-phone: 0 24px 40px -20px rgba(11, 34, 57, 0.6);
+
+  --duration-fast: 0.2s;
+  --duration-base: 0.3s;
+  --duration-slow: 0.35s;
+  --ease-standard: ease;
+  --transition-lift: translate var(--duration-base), box-shadow var(--duration-base);
+
+  --container-max: 1200px;
+  --container-gutter: 40px;
+  --container-gutter-sm: 20px;
+  --section-space-top: 88px;
+  --section-space-bottom: 96px;
+  --section-space-top-sm: 56px;
+  --section-space-bottom-sm: 56px;
+}
