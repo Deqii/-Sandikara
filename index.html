@@ -940,6 +940,120 @@
 </div>
 </div>
 </div>
+<div aria-hidden="true" aria-labelledby="consult-modal-title" aria-modal="true" class="modal" id="consult-modal" role="dialog">
+<div class="modal__backdrop" data-modal-backdrop></div>
+<div class="modal__dialog">
+<div class="modal__header">
+<h2 class="modal__title" id="consult-modal-title">
+            Jadwalkan konsultasi gratis
+          </h2>
+<button aria-label="Tutup" class="modal__close" data-modal-close type="button">
+<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-width="2.5" viewbox="0 0 24 24" width="16">
+<path d="M5 5l14 14M19 5L5 19"></path>
+</svg>
+</button>
+</div>
+<p class="modal__body">
+            Ceritakan kebutuhan Anda. Kami membalas paling lambat 1 jam di jam
+            kerja.
+          </p>
+<form class="modal__form" id="consult-form" novalidate="">
+<div class="field">
+<label for="consult-name">Nama</label>
+<input aria-describedby="consult-name-error" autocomplete="name" data-autofocus="" id="consult-name" name="name" required="" type="text"/>
+<p class="form__error" id="consult-name-error" data-error-for="name"></p>
+</div>
+<div class="field">
+<label for="consult-contact">Email atau WhatsApp</label>
+<input aria-describedby="consult-contact-error" autocomplete="email" id="consult-contact" name="contact" required="" type="text"/>
+<p class="form__error" id="consult-contact-error" data-error-for="contact"></p>
+</div>
+<div class="field">
+<label for="consult-service">Jenis layanan</label>
+<select aria-describedby="consult-service-error" id="consult-service" name="service" required="">
+<option value="">Pilih layanan</option>
+<option value="Website">Website</option>
+<option value="Aplikasi web">Aplikasi web</option>
+<option value="Aplikasi mobile">Aplikasi mobile</option>
+<option value="Desain tampilan">Desain tampilan</option>
+<option value="API dan integrasi">API dan integrasi</option>
+<option value="Hosting dan perawatan">Hosting dan perawatan</option>
+<option value="Otomatisasi">Otomatisasi</option>
+<option value="Lainnya">Lainnya</option>
+</select>
+<p class="form__error" id="consult-service-error" data-error-for="service"></p>
+</div>
+<div class="field">
+<label for="consult-budget">Estimasi timeline atau budget <span class="field__optional">(opsional)</span></label>
+<input id="consult-budget" name="budget" type="text"/>
+</div>
+<div class="field">
+<label for="consult-summary">Ringkasan kebutuhan</label>
+<textarea aria-describedby="consult-summary-error" id="consult-summary" name="summary" required=""></textarea>
+<p class="form__error" id="consult-summary-error" data-error-for="summary"></p>
+</div>
+<div class="modal__footer">
+<button class="b" data-submit="" type="submit">Kirim permintaan</button>
+</div>
+<p aria-live="polite" class="form__status" data-form-status="" role="status"></p>
+</form>
+<div class="form__success" data-form-success="" hidden="">
+<h3>Permintaan terkirim</h3>
+<p data-success-message="">
+            Terima kasih. Tim kami akan menghubungi Anda paling lambat 1 jam di
+            jam kerja.
+          </p>
+<button class="c" data-modal-close="" type="button">Tutup</button>
+</div>
+</div>
+</div>
+<div aria-hidden="true" aria-labelledby="privacy-modal-title" aria-modal="true" class="modal" id="privacy-modal" role="dialog">
+<div class="modal__backdrop" data-modal-backdrop></div>
+<div class="modal__dialog">
+<div class="modal__header">
+<h2 class="modal__title" id="privacy-modal-title">Kebijakan privasi</h2>
+<button aria-label="Tutup" class="modal__close" data-modal-close type="button">
+<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-width="2.5" viewbox="0 0 24 24" width="16">
+<path d="M5 5l14 14M19 5L5 19"></path>
+</svg>
+</button>
+</div>
+<div class="modal__body">
+<p>
+            Sandikara menghargai privasi Anda. Kebijakan ini menjelaskan data
+            apa yang kami kumpulkan saat Anda menggunakan situs dan layanan
+            kami, serta bagaimana data tersebut digunakan.
+          </p>
+<h3>Data yang kami kumpulkan</h3>
+<p>
+            Saat Anda mengirim formulir konsultasi, kami menerima nama, kontak,
+            jenis layanan, estimasi timeline atau budget, dan ringkasan
+            kebutuhan yang Anda tuliskan.
+          </p>
+<h3>Penggunaan data</h3>
+<p>
+            Data digunakan hanya untuk menindaklanjuti permintaan konsultasi dan
+            berkomunikasi mengenai proyek Anda. Kami tidak menjual atau
+            membagikan data Anda kepada pihak ketiga untuk tujuan pemasaran.
+          </p>
+<h3>Penyimpanan dan keamanan</h3>
+<p>
+            Data disimpan secara terbatas dan hanya diakses oleh tim yang
+            berkepentingan. Kami menjaga data dengan langkah keamanan yang
+            wajar.
+          </p>
+<h3>Hak Anda</h3>
+<p>
+            Anda dapat meminta akses, koreksi, atau penghapusan data dengan
+            menghubungi kami melalui kontak yang tercantum di bagian bawah
+            halaman ini.
+          </p>
+</div>
+<div class="modal__footer">
+<button class="c" data-modal-close="" type="button">Tutup</button>
+</div>
+</div>
+</div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script>
