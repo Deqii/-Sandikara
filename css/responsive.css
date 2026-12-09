@@ -31,7 +31,8 @@
   .service,
   .service--feature,
   .service--tall,
-  .service--wide {
+  .service--wide,
+  .works__grid > * {
     grid-column: auto;
     grid-row: auto;
   }
@@ -50,6 +51,12 @@
 
   .about__grid {
     gap: 32px;
+  }
+
+  .services__grid > *,
+  .works__grid > *,
+  .faq__grid > * {
+    min-width: 0;
   }
 
   .section__head {
@@ -94,11 +101,11 @@
     font-size: 104px;
   }
 
-  .site-nav {
+  .nb nav {
     display: none;
   }
 
-  .site-nav.is-open {
+  .nb.open nav {
     display: flex;
     position: absolute;
     left: 0;
@@ -113,30 +120,30 @@
     z-index: 20;
   }
 
-  .nav-pill {
+  .pill {
     display: none;
   }
 
-  .nav-toggle {
+  .mn {
     display: inline-flex;
   }
 
-  .nav-cta {
+  .nb .b {
     margin-left: auto;
     padding: 6px 6px 6px 16px;
     gap: 8px;
     font-size: 14px;
   }
 
-  .site-navbar {
+  .nb {
     padding-left: 16px;
   }
 
-  .nav-label--lg {
+  .lg {
     display: none;
   }
 
-  .nav-label--sm {
+  .sm {
     display: inline;
   }
 

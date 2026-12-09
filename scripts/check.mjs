@@ -10,6 +10,7 @@ const required = [
   "css/tokens.css",
   "css/base.css",
   "css/components.css",
+  "css/sections.css",
   "css/responsive.css",
 ];
 let failed = false;
@@ -50,6 +51,18 @@ if (existsSync("css")) {
       failed = true;
     }
     checked += 1;
+  }
+}
+
+if (existsSync("index.html")) {
+  const html = readFileSync("index.html", "utf8");
+  if (/\sstyle\s*=/.test(html)) {
+    console.error("inline style attribute found in index.html");
+    failed = true;
+  }
+  if (html.includes("[style*=")) {
+    console.error("legacy [style*=...] selector found in index.html");
+    failed = true;
   }
 }
 
