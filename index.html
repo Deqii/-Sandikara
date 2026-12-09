@@ -572,7 +572,7 @@
 <div class="process__text-13">
               Kebutuhan dan rencana kerja
             </div>
-<span class="process__text-14">[X minggu]</span>
+<span class="process__text-14" data-duration="0">[X minggu]</span>
 </div>
 </div>
 <div class="k process__flex-15 process__step">
@@ -596,7 +596,7 @@
 <div class="process__text-23">
               Prototipe dan arsitektur
             </div>
-<span class="process__text-24">[X minggu]</span>
+<span class="process__text-24" data-duration="1">[X minggu]</span>
 </div>
 </div>
 <div class="k process__flex-25 process__step">
@@ -619,7 +619,7 @@
 <div class="process__text-33">
               Demo di tiap sprint
             </div>
-<span class="process__text-34">[X minggu]</span>
+<span class="process__text-34" data-duration="2">[X minggu]</span>
 </div>
 </div>
 <div class="k process__flex-35 process__step">
@@ -644,7 +644,7 @@
 <div class="process__text-43">
               Kode dan dokumentasi diserahkan
             </div>
-<span class="process__text-44">[X minggu]</span>
+<span class="process__text-44" data-duration="3">[X minggu]</span>
 </div>
 </div>
 </div>
@@ -845,8 +845,9 @@
 <span class="footer__text-6">sandikara</span>
 </div>
 <p class="m footer__text-7">
-              Software house Indonesia.<br/>Jam kerja: [HARI KERJA],
-              09.00–17.00 WIB
+              Software house Indonesia.<br/>Jam kerja:
+              <span data-config="workingHours">[HARI KERJA]</span>, 09.00–17.00
+              WIB
             </p>
 </div>
 <div>
@@ -865,7 +866,7 @@
 <div class="footer__text-18">
               Kontak
             </div>
-<a class="footer__text-19" href="#">[EMAIL]</a><a class="footer__text-20" href="#">[WHATSAPP]</a>
+<a class="footer__text-19" data-config="email" href="#">[EMAIL]</a><a class="footer__text-20" data-config="whatsapp" href="#">[WHATSAPP]</a>
 </div>
 </div>
 <div class="footer__flex-21">
@@ -945,73 +946,7 @@
       const $ = (s, r = document) => r.querySelector(s),
         $$ = (s, r = document) => [...r.querySelectorAll(s)];
       const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const nb = $(".nb"),
-        mn = $(".mn");
-      mn.onclick = () => {
-        const o = nb.classList.toggle("open");
-        mn.setAttribute("aria-expanded", o);
-      };
-      $$(".nb nav a").forEach((a) =>
-        a.addEventListener("click", () => {
-          nb.classList.remove("open");
-          mn.setAttribute("aria-expanded", false);
-        })
-      );
-      const nl = $$(".nb nav a"),
-        pill = $(".nb .pill"),
-        nv = $(".nb nav");
-      let act = null;
-      const mv = (a) => {
-        if (a && getComputedStyle(nv).display !== "none")
-          gsap.to(pill, {
-            x: a.offsetLeft,
-            width: a.offsetWidth,
-            opacity: 1,
-            duration: RM ? 0 : 0.5,
-            ease: "expo.out",
-          });
-      };
-      const hide = () => gsap.to(pill, { opacity: 0, duration: RM ? 0 : 0.2 });
-      const setA = (a) => {
-        act = a;
-        nl.forEach((x) => x.classList.toggle("on", x === a));
-        a ? mv(a) : hide();
-      };
-      nl.forEach((a) => a.addEventListener("mouseenter", () => mv(a)));
-      nv.addEventListener("mouseleave", () => (act ? mv(act) : hide()));
-      const io = new IntersectionObserver(
-        (es) =>
-          es.forEach((e) => {
-            if (e.isIntersecting)
-              setA(nl.find((a) => a.hash === "#" + e.target.dataset.s));
-          }),
-        { rootMargin: "-35% 0px -55% 0px" }
-      );
-      ["layanan", "karya", "proses", "tentang"].forEach((id) => {
-        const t = document.getElementById(id).closest(".w");
-        t.dataset.s = id;
-        io.observe(t);
-      });
-      const tg = (q, o, an) => {
-        q.classList.toggle("open", o);
-        $(".qh", q).setAttribute("aria-expanded", o);
-        const a = $(".qa", q);
-        an && !RM
-          ? gsap.to(a, {
-              height: o ? "auto" : 0,
-              duration: 0.45,
-              ease: "power3.inOut",
-            })
-          : gsap.set(a, { height: o ? "auto" : 0 });
-      };
       const qs = $$(".q");
-      qs.forEach((q, i) => {
-        tg(q, i === 0, 0);
-        $(".qh", q).onclick = () => {
-          const o = !q.classList.contains("open");
-          qs.forEach((x) => tg(x, x === q && o, 1));
-        };
-      });
       const ch = $("#chat"),
         fab = $("#fab");
       const open = (o) => {
@@ -1207,5 +1142,6 @@
         });
       }
     </script>
+<script src="js/main.js" type="module"></script>
 </body>
 </html>
