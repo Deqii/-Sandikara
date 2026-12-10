@@ -1,4 +1,4 @@
-export const MODEL = "gemini-2.5-flash";
+export const MODEL = "gemini-3.5-flash-lite";
 
 export const MAX_MESSAGES = 20;
 export const MAX_MESSAGE_LENGTH = 4000;
