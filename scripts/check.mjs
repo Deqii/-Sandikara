@@ -7,6 +7,8 @@ const required = [
   ".gitignore",
   "package.json",
   "index.html",
+  "assets/favicon.svg",
+  "assets/apple-touch-icon.png",
   "css/tokens.css",
   "css/base.css",
   "css/components.css",
