@@ -1,7 +1,8 @@
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 
-const clean = (targets) => [...(targets || [])].filter(Boolean);
+const clean = (targets) =>
+  (targets instanceof Element ? [targets] : [...(targets || [])]).filter(Boolean);
 
 function initHero(gsap) {
   const heading = $(".hero__text-2");
@@ -139,7 +140,7 @@ function initSectionReveals(gsap) {
     });
   };
 
-  $$("h2").forEach((heading) => reveal(heading, heading));
+  $$("h2").forEach((heading) => reveal([heading], heading));
 
   const highlights = $(".highlights-wrap");
   if (highlights && highlights.firstElementChild) {
