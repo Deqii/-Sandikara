@@ -6,7 +6,7 @@ Website profil Sandikara — *software house* yang membuat website, aplikasi web
 
 - **Frontend:** HTML, CSS, JavaScript (ES modules). Animasi memakai GSAP + ScrollTrigger via CDN.
 - **Serverless:** Vercel Functions (`api/*.js`).
-- **AI:** Google Gemini via `@google/genai` (model `gemini-2.5-flash`).
+- **AI:** Google Gemini via `@google/genai` (model `gemini-3.5-flash-lite`).
 - **Tooling:** Node.js `>=20`, `vercel` CLI, `node:test` untuk unit test.
 
 ## Struktur folder
